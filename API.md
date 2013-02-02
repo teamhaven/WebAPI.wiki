@@ -27,6 +27,28 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
+## Collector API
+<ul>
+<li>List calls</li>
+<li>Get a specific call</li>
+<li>Edit a call</li>
+<li>Get the questionnaire for a call</li>
+<li>Get the answers for a call</li>
+<li>Update the answers for a call<li>
+</ul>
+
+### User management
+/api/users
+
+### Logging
+/api/log
+
+### Audit trail
+/api/audit
+
+### Localisation
+/api/localisation
+
 # Who am I?
 
     GET /api/user
