@@ -1,0 +1,143 @@
+The Web API is a new REST based interface to key parts of the TeamHaven Server business layer. It is available under the /api URL of TeamHaven servers. Eg:
+
+http://www.teamhaven.com/api  
+http://dev.teamhaven.com/api  
+http://beta.teamhaven.com/api  
+
+Eventually it will be available via HTTPS as well, but currently it is not.
+
+# Authorisation
+Authorisation is performed via HTTP Basic authorisation, using Base64 encoded TeamHaven credentials. It is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
+
+``Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy``
+
+or
+
+``Authorization: TeamHaven username/account:password``
+
+A standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to take any action, as their requests will already contain the required cookie. This means you can log into TeamHaven and review the output of any GET requests via your web browser, provided it can display XML or JSON output.
+
+# Status codes
+<dl>
+<dt>2xx</dt><dd>Success</dd>
+<dt>4xx</dt>
+<dd>
+  Something was wrong with your request. Check the <code>Message</code> property of the response for more information about what was wrong.
+</dd>
+<dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
+</dl>
+
+# Who am I?
+
+    GET /api/user
+
+Gets information about the logged in user.
+
+    GET /api/users/schema
+
+Gets the user schema.
+
+# Error log
+
+    GET /api/log
+
+List all login sessions matching the specified criteria
+
+### Query String Parameters
+<dl>
+<dt>severity</dt>
+<dd>Return only login sessions with an error at least a severe as level N. The lower the severity number, the worse the issue. Levels 0-3 are actual errors, Levels 4-7 are warnings and debug messages.
+<dt>user</dt>
+<dd>Only return sessions associated with the specified User ID.
+</dl>
+
+    GET /api/log/:ticket
+
+List individual log entries for the given login session.
+
+# Audit Log
+The Audit Log tracks actions that have affected certain TeamHaven objects, providing an audit trail of who has modified them.
+
+    GET /api/audit/:type/:id
+
+List actions that modified the specified object.
+
+### URL parameters
+
+<dl>
+  <dt>type</dt>
+  <dd><code>call</code> for the call audit log</dd>
+  <dt>id</dt>
+  <dd>The TeamHaven ID of the object being audited. Ie, a Call ID when type=<code>call</code></dd>
+</dl>
+
+# Checkins
+Checkins allow a user to send status updates about a specific call to the server without having to complete the call itself.
+
+    POST /api/user/calls/:id/checkins
+
+Send a status update.
+
+### URL parameters
+<dl>
+  <dt>id</dt>
+  <dd>The Call ID that the user is sending a status update for</dd>
+</dl>
+
+### Body
+```javascript
+{
+  Type: 1,
+  Date: '2013-02-01T14:49:40.223',
+  LatLng: { Lat = 52.5, Lng = 0.2 },
+  Message: 'Arrived at store'
+}
+```
+<dl>
+  <dt>Type</dt>
+  <dd>
+    The type of checkin being posted:
+    <ul>
+      <li><code>1</code>Arrival</li>
+      <li><code>2</code>Departure</li>
+      <li><code>3</code>Status update</li>
+    </ul>
+  </dd>
+  <dt>Date</dt>
+  <dd>Optional UTC date and time of the checkin.</dd>
+  <dt>LatLng</dt>
+  <dd>An optional object giving the latitude and longitude of the user's current position.</dd>
+  <dt>Message</dt>
+  <dd>An optional message</dd>
+</dl>
+
+    GET /api/calls/:id/checkins
+
+List the checkins posted for specific call.
+
+# Localisation
+
+    GET /api/localisation/text/:culture/:path
+
+Lists the localised text for a set of labels.
+
+### URL parameters
+<dl>
+  <dt>culture</dt>
+  <dd>An ISO 639-2 language code, eg <code>en</code>for English, or <code>fr</code> for French</dd>.
+  <dt>path</dt>
+  <dd>Further parts of the path allow a subset of labels to be returned, eg <code>/api/localisation/text/en/CallStatus</code> will return the English translations of all labels beginning with <code>/CallStatus</code>.</dd>
+</dl>
+
+### Query String Parameters
+<dl>
+  <dt>platform</dt>
+  <dd>
+      An optional platform identifier that filters the results to just those flagged as required by the given platform:
+      <ul>
+        <li><code>pocketpc</code>Windows Mobile</li>
+        <li><code>android</code>Android</li>
+        <li><code>windows8</code>Windows RT and Windows 8</li>
+      </ul>
+  </dd>
+</dl>
