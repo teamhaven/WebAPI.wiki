@@ -2,5 +2,5 @@ The TeamHaven Web API provides a REST-based interface to core TeamHaven function
 
 **Please "watch" this repository if you are using the Web API so we can keep you informed of changes.**
 
-# API
+## API
 [[API documentation|API]]
