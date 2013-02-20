@@ -19,7 +19,7 @@ or
 
 ``Authorization: TeamHaven username/account:password``
 
-A standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to take any action, as their requests will already contain the required cookie. This means you can log into TeamHaven and review the output of any GET requests via your web browser, provided it can display XML or JSON output.
+In addition, a standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to take any action, as their requests will already contain the required cookie. This means you can log into the TeamHaven website and review the output of any GET requests via your web browser, provided it can display XML or JSON output.
 
 # Status codes
 <dl>
