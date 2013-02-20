@@ -34,12 +34,10 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 <li>Edit a call</li>
 <li>Get the questionnaire for a call</li>
 <li>Get the answers for a call</li>
-<li>Update the answers for a call<li>
+<li>Update the answers for a call</li>
 <li>List projects</li>
 <li>Get information about a specific project</li>
 </ul>
-
-[[Collector API]]
 
 ### User management
 /api/users
