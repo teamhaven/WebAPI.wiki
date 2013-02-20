@@ -70,6 +70,15 @@ Gets information about the specified project.
   <dd>The Project ID to retrieve.</dd>
 </dl>
 
+### Response
+```javascript
+{
+  ProjectID: 1,            // Project ID
+  Name: "A test project",  // Project name
+  CheckinMode: 0           // Checkin Mode: 0 = Off, 1 = Required
+}
+```
+
 # Error log
 
     GET /api/log
