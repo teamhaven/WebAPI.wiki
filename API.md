@@ -7,11 +7,11 @@ Authorisation is done using the standard HTTP Authorization header. There are tw
 
 ``username/password:account``
 
-Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials. However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
+Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials.
 
 ``Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy``
 
-or
+However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
 
 ``Authorization: TeamHaven username/account:password``
 
