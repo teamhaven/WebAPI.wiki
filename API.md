@@ -7,7 +7,7 @@ http://beta.teamhaven.com/api
 Eventually it will be available via HTTPS as well, but currently it is not.
 
 # Authorisation
-There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
+Authorisation is done using the standard HTTP Authorization header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
 
 ``username/password:account``
 
