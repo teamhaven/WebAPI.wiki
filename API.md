@@ -39,6 +39,20 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 <li>Get information about a specific project</li>
 </ul>
 
+## Who am I?
+
+    GET /api/user
+
+Gets information about the logged in user.
+
+### Query String Parameters
+<dl>
+  <dt>schema</dt>
+  <dd>
+      <code>true</code> to include the User Attribute Schema in the response.
+  </dd>
+</dl>
+
 ## Projects
 
     GET /api/users/projects
@@ -53,20 +67,6 @@ Gets information about the specified project.
 <dl>
   <dt>id</dt>
   <dd>The Project ID to retrieve.</dd>
-</dl>
-
-# Who am I?
-
-    GET /api/user
-
-Gets information about the logged in user.
-
-### Query String Parameters
-<dl>
-  <dt>schema</dt>
-  <dd>
-      If <code>true</code>, then the account's user schema is included in the response.
-  </dd>
 </dl>
 
 # Error log
