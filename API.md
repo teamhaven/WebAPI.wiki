@@ -27,7 +27,7 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
-## Collector API
+# Collector API
 <ul>
 <li>List calls</li>
 <li>Get a specific call</li>
@@ -39,17 +39,21 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 <li>Get information about a specific project</li>
 </ul>
 
-### User management
-/api/users
+## Projects
 
-### Logging
-/api/log
+    GET /api/users/projects
 
-### Audit trail
-/api/audit
+List all projects the user has access to
 
-### Localisation
-/api/localisation
+    GET /api/users/project/:id
+
+Gets information about the specified project.
+
+### URL parameters
+<dl>
+  <dt>id</dt>
+  <dd>The Project ID to retrieve.</dd>
+</dl>
 
 # Who am I?
 
@@ -57,9 +61,13 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 
 Gets information about the logged in user.
 
-    GET /api/users/schema
-
-Gets the user schema.
+### Query String Parameters
+<dl>
+  <dt>schema</dt>
+  <dd>
+      If <code>true</code>, then the account's user schema is included in the response.
+  </dd>
+</dl>
 
 # Error log
 
@@ -148,7 +156,7 @@ Lists the localised text for a set of labels.
 ### URL parameters
 <dl>
   <dt>culture</dt>
-  <dd>An ISO 639-2 language code, eg <code>en</code>for English, or <code>fr</code> for French</dd>.
+  <dd>An ISO 639-2 language code, eg <code>en</code>for English, or <code>fr</code> for French.</dd>
   <dt>path</dt>
   <dd>Further parts of the path allow a subset of labels to be returned, eg <code>/api/localisation/text/en/CallStatus</code> will return the English translations of all labels beginning with <code>/CallStatus</code>.</dd>
 </dl>
