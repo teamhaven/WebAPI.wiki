@@ -7,7 +7,11 @@ http://beta.teamhaven.com/api
 Eventually it will be available via HTTPS as well, but currently it is not.
 
 # Authorisation
-Authorisation is performed via HTTP Basic authorisation, using Base64 encoded TeamHaven credentials. It is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
+There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
+
+``username/password:account``
+
+Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials. However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
 
 ``Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy``
 
