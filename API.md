@@ -29,6 +29,7 @@ A standard TeamHaven authentication cookie can also be used, so that if web page
 
 # Collector API
 <ul>
+<li>Who am I</li>
 <li>List calls</li>
 <li>Get a specific call</li>
 <li>Edit a call</li>
