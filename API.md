@@ -83,7 +83,7 @@ Gets information about the specified project.
 
 ---
 
-# Error Log API
+# Logging API
 
     GET /api/log
 
@@ -103,7 +103,7 @@ List individual log entries for the given login session.
 
 ---
 
-# Audit Log API
+# Auditing API
 The Audit Log tracks actions that have affected certain TeamHaven objects, providing an audit trail of who has modified them.
 
     GET /api/audit/:type/:id
