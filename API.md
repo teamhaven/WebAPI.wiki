@@ -56,11 +56,11 @@ Gets information about the logged in user.
 
 ## Projects
 
-    GET /api/users/projects
+    GET /api/user/projects
 
 List all projects the user has access to
 
-    GET /api/users/project/:id
+    GET /api/user/project/:id
 
 Gets information about the specified project.
 
