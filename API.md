@@ -27,6 +27,8 @@ In addition, a standard TeamHaven authentication cookie can also be used, so tha
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
+---
+
 # Collector API
 <ul>
 <li>Who am I?</li>
@@ -79,7 +81,9 @@ Gets information about the specified project.
 }
 ```
 
-# Error log
+---
+
+# Error Log API
 
     GET /api/log
 
@@ -97,7 +101,9 @@ List all login sessions matching the specified criteria
 
 List individual log entries for the given login session.
 
-# Audit Log
+---
+
+# Audit Log API
 The Audit Log tracks actions that have affected certain TeamHaven objects, providing an audit trail of who has modified them.
 
     GET /api/audit/:type/:id
@@ -132,7 +138,9 @@ List actions that modified the specified object.
 ]
 ```
 
-# Checkins
+---
+
+# Checkin API
 Checkins allow a user to send status updates about a specific call to the server without having to complete the call itself.
 
     POST /api/user/calls/:id/checkins
@@ -176,7 +184,9 @@ Send a status update.
 
 List the checkins posted for specific call.
 
-# Localisation
+---
+
+# Localisation API
 
     GET /api/localisation/text/:culture/:path
 
