@@ -188,11 +188,11 @@ List the checkins posted for specific call.
 
 # Search API
 
-    GET /api/search
+    GET /api/search?q=:term
 
 Search for Calls, Targets and Users matching a simple search term. Any users whose Username or Displayname contains the term are returned, as are any Targets whose Name or Details containing the term.
 
-### URL parameters
+### Query String parameters
 <dl>
   <dt>q</dt>
   <dd>Search term. If numeric, then matching Call ID, Target ID and User IDs will also be returned.</dd>
@@ -230,7 +230,7 @@ Lists the localised text for a set of labels.
   <dd>Further parts of the path allow a subset of labels to be returned, eg <code>/api/localisation/text/en/CallStatus</code> will return the English translations of all labels beginning with <code>/CallStatus</code>.</dd>
 </dl>
 
-### Query String Parameters
+### Query String parameters
 <dl>
   <dt>platform</dt>
   <dd>
