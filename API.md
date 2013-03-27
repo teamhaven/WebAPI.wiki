@@ -27,6 +27,8 @@ In addition, a standard TeamHaven authentication cookie can also be used, so tha
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
+# API index
+- [[Collector API|API#collector-api]]
 ---
 
 # Collector API
