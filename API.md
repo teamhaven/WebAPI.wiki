@@ -28,7 +28,13 @@ In addition, a standard TeamHaven authentication cookie can also be used, so tha
 </dl>
 
 # API index
-- [[Collector API|API#collector-api]]
+
+1. [[Collector API|API#collector-api]]
+1. [[Logging API]]
+1. [[Auditing API]]
+1. [[Checkin API]]
+1. [[Search API]]
+1. [[Localisation API]]
 ---
 
 # Collector API
