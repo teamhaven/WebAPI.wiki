@@ -5,7 +5,7 @@ Eventually it will be available via HTTPS as well, but currently it is not.
 # Authorisation
 Authorisation is done using the standard HTTP Authorization header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
 
-``username/account:password:``
+``username/account:password``
 
 Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials.
 
