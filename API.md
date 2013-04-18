@@ -17,6 +17,11 @@ However, for debugging purposes, it is also possible to provide unencoded creden
 
 In addition, a standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to provide any authorisation information, as their requests will already contain the required cookie. This means it is possible to log into the TeamHaven website and review the output of any GET requests via a web browser, provided it can request and display XML or JSON output.
 
+# Content-Type
+Request content must be UTF-8 encoded and presented as text/json or application/json.
+
+``Content-Type: application/json; charset=UTF-8``
+
 # Status codes
 <dl>
 <dt>2xx</dt><dd>Success</dd>
