@@ -167,7 +167,7 @@ Send a status update.
 {
   Type: 1,
   Date: '2013-02-01T14:49:40.223',
-  LatLng: { Lat = 52.5, Lng = 0.2 },
+  LatLng: { Lat: 52.5, Lng: 0.2 },
   Message: 'Arrived at store'
 }
 ```
