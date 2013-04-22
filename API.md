@@ -184,7 +184,7 @@ Send a status update.
       <li><code>1</code>Arrival - Marks the visit as "In progress"</li>
       <li><code>2</code>Departure - Marks the visit as "Completed" (although the answers may not have been received yet)</li>
       <li><code>3</code>Status update</li>
-      <li><code4</code>Reset - Use when a user closes their questionnaire without saving the answers</li>
+      <li><code>4</code>Reset - Use when a user closes their questionnaire without saving the answers</li>
     </ul>
   </dd>
   <dt>Date</dt>
@@ -252,8 +252,9 @@ Lists the localised text for a set of labels.
       An optional platform identifier that filters the results to just those flagged as required by the given platform:
       <ul>
         <li><code>pocketpc</code>Windows Mobile</li>
-        <li><code>android</code>Android</li>
+        <li><code>android</code>Google Android</li>
         <li><code>windows8</code>Windows RT and Windows 8</li>
+        <li><code>ios</code>Apple iOS</li>
       </ul>
   </dd>
 </dl>
