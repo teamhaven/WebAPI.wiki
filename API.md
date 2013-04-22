@@ -181,9 +181,10 @@ Send a status update.
   <dd>
     The type of checkin being posted:
     <ul>
-      <li><code>1</code>Arrival</li>
-      <li><code>2</code>Departure</li>
+      <li><code>1</code>Arrival - Marks the visit as "In progress"</li>
+      <li><code>2</code>Departure - Marks the visit as "Completed" (although the answers may not have been received yet)</li>
       <li><code>3</code>Status update</li>
+      <li><code4</code>Reset - Use when a user closes their questionnaire without saving the answers</li>
     </ul>
   </dd>
   <dt>Date</dt>
