@@ -184,7 +184,6 @@ Send a status update.
       <li><code>1</code> Arrival - Marks the visit as "In progress"</li>
       <li><code>2</code> Departure - Marks the visit as "Completed" (although the answers may not have been received yet)</li>
       <li><code>3</code> Status update</li>
-      <li><code>4</code> Reset - Use when a user closes their questionnaire without saving the answers</li>
     </ul>
   </dd>
   <dt>Date</dt>
@@ -197,7 +196,11 @@ Send a status update.
 
     GET /api/calls/:id/checkins
 
-List the checkins posted for specific call.
+List the checkins made against the call.
+
+    DELETE /api/calls/:id/checkins
+
+Delete all the user's checkins for the call.
 
 ---
 
