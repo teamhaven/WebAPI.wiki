@@ -327,4 +327,5 @@ Returns information about the most recent version of TeamHaven Mobile for Androi
 
   // Url to the user guide
   UserGuideUrl: "https://dl.dropbox.com/s/slrxl22daquhdxh/TeamHaven%20Mobile%20for%20Android%20user%20guide.pdf"
+}
 ```
