@@ -78,7 +78,7 @@ Gets information about the logged in user.
 
 List all projects the user has access to
 
-    GET /api/user/project/:id
+    GET /api/user/projects/:id
 
 Gets information about the specified project.
 
