@@ -210,7 +210,7 @@ Delete all the user's checkins for the call.
 
     GET /api/search?q=:term
 
-Search for Calls, Targets and Users matching a simple search term. Any users whose Username or Displayname contains the term are returned, as are any Targets whose Name or Details containing the term.
+Search for Calls, Targets, Users and Projects matching a simple search term. Any users whose Username or Displayname contains the term are returned, as are any Targets whose Name or Details contain the term and any Projects whose Name contains the term.
 
 ### Query String parameters
 <dl>
@@ -233,6 +233,10 @@ Users: // An array of matching Users or null if no matches
 [
   { UserID: 1, Username: "admin", DisplayName: "Administrator" }
 ],
+Projects: // An array of matching Projects or null if no patches
+[
+  { ProjectID: 2, ProjectName: "Demo project" }
+]
 ```
 
 ---
