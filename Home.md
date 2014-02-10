@@ -2,5 +2,15 @@ The TeamHaven Web API provides a REST-based interface to core TeamHaven function
 
 **Please "watch" this repository if you are using the Web API so we can keep you informed of changes.**
 
-## API
-[[API documentation|API]]
+## API overview
+The [[API overview|API]] is essential reading to understand the basic principals of how to use the API.
+
+## API contents
+1. [[Collector API|Collector-API]]
+1. [[Logging API|Log-API]]
+1. [[Auditing API|Audit-API]]
+1. [[Checkin API|Checkin-API]]
+1. [[Search API|Search-API]]
+1. [[Localisation API|Localisation-API]]
+1. [[Stats API|Stats-API]]
+1. [[Android API|Android-API]]
