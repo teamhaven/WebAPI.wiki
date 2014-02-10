@@ -1,10 +1,8 @@
 The Android API provides TeamHaven Mobile for Android with specialised interface.
 
-## Latest version
-
     GET /api/platforms/android/version
 
-Returns information about the most recent version of TeamHaven Mobile for Android.
+Get information about the most recent version of TeamHaven Mobile for Android.
 
 ### Response
 
