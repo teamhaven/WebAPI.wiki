@@ -30,6 +30,9 @@ Request content must be UTF-8 encoded and presented as text/json or application/
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
+# HTTP Redirects
+The API HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
+
 # API index
 
 1. [[Collector API|API#collector-api]]
