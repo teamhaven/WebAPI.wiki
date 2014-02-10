@@ -32,19 +32,3 @@ Request content must be UTF-8 encoded and presented as text/json or application/
 
 # HTTP Redirects
 The API HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
-
-# API index
-
-1. [[Collector API|Collector-API]]
-1. [[Logging API|Log-API]]
-1. [[Auditing API|Audit-API]]
-1. [[Checkin API|Checkin-API]]
-1. [[Search API|Search-API]]
-1. [[Localisation API|Localisation-API]]
-1. [[Stats API|Stats-API]]
-1. [[Android API|Android-API]]
-1. [[Users API|Users-API]]
-1. [[Targets API|Targets-API]]
-1. [[Calls API|Calls-API]]
-
----

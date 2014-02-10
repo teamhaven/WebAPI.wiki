@@ -1,21 +1,21 @@
 The Users API provides access to the User Manager functionality of TeamHaven.
 
-    GET /users/:u[?schema=true]
+    GET /api/users/:u[?schema=true]
 
  Get information about the specified user. If ``schema=true`` is present, then the User's Attribute Schema is included in the response.
 
-    PUT /users/:u
+    PUT /api/users/:u
 
  Updates the specified user
 
-    POST /users
+    POST /api/users
 
  Create a new user
 
-    DELETE /users/:u
+    DELETE /api/users/:u
 
  Delete an existing user
 
- 	GET /users/closest?position=:latlng&radius:r[&incumbent=:u]
+ 	GET /api/users/closest?position=:latlng&radius:r[&incumbent=:u]
 
  Find users closest to the specified position.
