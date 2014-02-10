@@ -43,5 +43,8 @@ The API HTTP redirection where appropriate. Clients should assume that any reque
 1. [[Localisation API|Localisation-API]]
 1. [[Stats API|Stats-API]]
 1. [[Android API|Android-API]]
+1. [[Users API|Users-API]]
+1. [[Targets API|Targets-API]]
+1. [[Calls API|Calls-API]]
 
 ---
