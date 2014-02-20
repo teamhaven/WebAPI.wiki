@@ -8,7 +8,7 @@ List actions that modified the specified object.
 
 <dl>
   <dt>type</dt>
-  <dd><code>call</code> for the call audit log</dd>
+  <dd><code>call</code> or <code>projecttarget</code></dd>
   <dt>id</dt>
   <dd>The TeamHaven ID of the object being audited. Ie, a Call ID when type=<code>call</code></dd>
 </dl>
