@@ -1,4 +1,4 @@
-The Calls API provides access to TeamHavens Call Management functionality.
+The Calls API provides access to TeamHaven's Call Management functionality.
 
     GET /api/calls/:id[?schema=true]
 
