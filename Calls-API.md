@@ -6,7 +6,11 @@ Retrieves the Call with the specified Call ID. If ``schema=true``, then the Call
 
     GET /api/calls/:id/questionnaire
 
-Retrieves the Call's questionnaire design.
+Retrieves the Call's questionnaire. This questionnaire will be customised for the call - any items known not to be present will not appear.
+
+    GET /api/calls/:id/questionnaire/manifest
+
+Retrieves the Call's questionnaire in manifest format. This format does not contain any layout information and instead just presents a list of all the Questions and Items.
 
     GET /api/calls/:id/answers
 
