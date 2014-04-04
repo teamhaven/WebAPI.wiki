@@ -22,64 +22,45 @@ Request content must be UTF-8 encoded and presented as text/json or application/
 
 # Status codes
 
-## Success responses
-<dl>
-<dt>2xx</dt><dd>Success</dd>
-</dl>
+## 2xx - Success responses
+Any status code in the range 200 - 299 indicates that the request was successful. The actual status code value will vary according to the specific API being used.
 
-## Redirect responses
-<dl>
-<dt>301</dt>
-<dd>Resource has permanently moved to a new location. This old location is being maintained for backwards compatibility only and may be removed in the future. Update your code to reflect the new location.</dd>
-<dt>302</dt>
-<dd>Resource has temporarily been moved to a different location, resubmit your request to the new location</dd>
-</dl>
+## 3xx - Redirect responses
 
-## Client-side error responses
-<dl>
+### 301 - Moved Permanently
+Resource has permanently moved to a new location. This old location is being maintained for backwards compatibility only and may be removed in the future. Update your code to reflect the new location.
 
-<dt>400 - Bad Request</dt>
-<dd>
-Something was wrong with your request. Check the <code>Message</code> property of the response for more information about what was wrong.
+### 302 - Moved Temporarily
+Resource has temporarily been moved to a different location, resubmit your request to the new location.
+
+## 4xx - Client-side error responses
+
+### 400 - Bad Request
+Something was wrong with your request. Check the ``Message`` property of the response for more information about what was wrong.
 Make sure that your request is valid - check the headers and the content.
-</dd>
 
-<dt>401 - Authorization Required</dt>
-<dd>
+### 401 - Authorization Required
 Make sure you have provided a valid Authorization header. Make sure that the Username, Password and Account are correct.
-</dd>
 
-<dt>403 - Not Authorized</dt>
-<dd>
+### 403 - Not Authorized
 The credentials contained in the Authorization header to not permit access to the requested resource.
-</dd>
 
-<dt>404 - Not Found</dt>
-<dd>
+### 404 - Not Found
 The requested resource could not be found. Make sure the URL is correct, and if it is, make sure that the ID of the resource you are trying to access is also correct. Eg:  
 
 ``/api/call/1234`` - This is incorrect because the API URL is ``/api/calls`` (not ``/api/call``).
 
-``/api/calls/4567`` - This might return 404 because Call ID 4567 does not exist``.
-</dd>
+``/api/calls/4567`` - This might return 404 because Call ID 4567 does not exist.
 
-<dt>410 - Gone</dt>
-<dd>
-The resource you are trying to access has been depcrecated and subsequently removed from the API. Update your application to use the latest version of the API.
-</dd>
+### 410 - Gone
+The resource you are trying to access has been deprecated and subsequently removed from the API. Update your application to use the latest version of the API.
 
-<dt>429 - Too Many Requests</dt>
-<dd>
-The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be servied. Make no more requests from this IP address until then.
+### 429 - Too Many Requests
+The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.
 *Not currently implemented*
-</dd>
 
-</dl>
-
-## Server-side error responses
-<dl>
-<dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
-</dl>
+## 5xx - Server-side error responses
+Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
 
 # HTTP Redirects
 The API uses HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
@@ -111,7 +92,7 @@ Wherever possible, TeamHaven will use the same URL for the same resource between
 
 In situations where a part of the API has been removed, the API will return a ``410 - Gone`` response, indicating that the resource no longer exists.
 
-If the API has been moved to a different URL, then the server will respond with ``301 - Moved Permanently`` and the ``Location`` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevent parts of the API documentation and update your application accordingly.
+If the API has been moved to a different URL, then the server will respond with ``301 - Moved Permanently`` and the ``Location`` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevant parts of the API documentation and update your application accordingly.
 
 # General recommendations
 1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
