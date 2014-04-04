@@ -12,6 +12,8 @@ Retrieves the Call's questionnaire. This questionnaire will be customised for th
 
 Retrieves the Call's questionnaire in manifest format. This format does not contain any layout information and instead just presents a list of all the Questions and Items.
 
+*This API will be replaced by ``GET /api/calls/:id/questionnaire`` using a custom media type in the next version of the API.*
+
     GET /api/calls/:id/answers
 
 Retrieves the Call's Answers. Will return ``204 - No Content`` if the Call is not in Completed status.
