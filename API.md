@@ -21,14 +21,99 @@ Request content must be UTF-8 encoded and presented as text/json or application/
 ``Content-Type: application/json; charset=UTF-8``
 
 # Status codes
+
+## Success responses
 <dl>
 <dt>2xx</dt><dd>Success</dd>
-<dt>4xx</dt>
+</dl>
+
+## Redirect responses
+<dl>
+<dt>301</dt>
+<dd>Resource has permanently moved to a new location. This old location is being maintained for backwards compatibility only and may be removed in the future. Update your code to reflect the new location.</dd>
+<dt>302</dt>
+<dd>Resource has temporarily been moved to a different location, resubmit your request to the new location</dd>
+</dl>
+
+## Client-side error responses
+<dl>
+
+<dt>400 - Bad Request</dt>
 <dd>
-  Something was wrong with your request. Check the <code>Message</code> property of the response for more information about what was wrong.
+Something was wrong with your request. Check the <code>Message</code> property of the response for more information about what was wrong.
+Make sure that your request is valid - check the headers and the content.
 </dd>
+
+<dt>401 - Authorization Required</dt>
+<dd>
+Make sure you have provided a valid Authorization header. Make sure that the Username, Password and Account are correct.
+</dd>
+
+<dt>403 - Not Authorized</dt>
+<dd>
+The credentials contained in the Authorization header to not permit access to the requested resource.
+</dd>
+
+<dt>404 - Not Found</dt>
+<dd>
+The requested resource could not be found. Make sure the URL is correct, and if it is, make sure that the ID of the resource you are trying to access is also correct. Eg:  
+
+``/api/call/1234`` - This is incorrect because the API URL is ``/api/calls`` (not ``/api/call``).
+
+``/api/calls/4567`` - This might return 404 because Call ID 4567 does not exist``.
+</dd>
+
+<dt>410 - Gone</dt>
+<dd>
+The resource you are trying to access has been depcrecated and subsequently removed from the API. Update your application to use the latest version of the API.
+</dd>
+
+<dt>429 - Too Many Requests</dt>
+<dd>
+The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be servied. Make no more requests from this IP address until then.
+*Not currently implemented*
+</dd>
+
+</dl>
+
+## Server-side error responses
+<dl>
 <dt>5xx</dt><dd>An exception prevented the server from processing your request, contact support@teamhaven.com for assistance.</dd>
 </dl>
 
 # HTTP Redirects
-The API HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
+The API uses HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
+
+# User-Agent header
+The API expects that the User-Agent header conforms to the following syntax:
+
+``User-Agent: app=your application name; email=your contact email address``
+
+Optionally you may also include version information:
+
+``User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com``
+
+Other User-Agent values will be tolerated for minor usage, but sustained usage will result in a ``400 - Bad Request`` response.
+
+# API versioning
+
+## The Accept header (Not implemented)
+The API uses the Accept header to allow applications to identify a version-specific format of a resource:
+
+``Accept: application/vnd.teamhaven+json; v=1`` - This requests version 1 of a resource representation to be returned in JSON encoding.
+
+In cases where the Accept header is not specified, or a generic MIME type such as ``application/json`` is requested, then the API will always use the most recent version.
+
+Other values of the Accept header may result in a ``406 - Not Acceptable`` response.
+
+## URLs and status codes
+Wherever possible, TeamHaven will use the same URL for the same resource between all API versions. For instance, API v1 and API v2 will both use ``/api/calls/:id`` to access a Call. However, v2 of the API may return a different representation of the Call - perhaps there will be additional fields, perhaps the structure will have changed. To select between the two different representations, use the ``Accept`` header described above.
+
+In situations where a part of the API has been removed, the API will return a ``410 - Gone`` response, indicating that the resource no longer exists.
+
+If the API has been moved to a different URL, then the server will respond with ``301 - Moved Permanently`` and the ``Location`` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevent parts of the API documentation and update your application accordingly.
+
+# General recommendations
+1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
+2. Be prepared for the API to return 301 and 302 redirect responses and resubmit your request to the new location. Perhaps flag 301 responses to a developer so they know that they are aware the application is using deprecated URLs.
+3. Never assume that your API call will succeed - always check the response status code.
