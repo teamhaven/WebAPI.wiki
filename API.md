@@ -2,9 +2,9 @@ The Web API is a new REST based interface to key parts of the TeamHaven Server b
 
 1. [Authorization](#authorization)  
 1. [Content-Type header](#content-type-header)  
+1. [User-Agent header](#user-agent-header)  
 1. [Status Codes](#status-codes)  
 1. [HTTP Redirects](#http-redirects)  
-1. [User-Agent header](#user-agent-header)  
 1. [API versioning](#api-versioning)  
 1. [General recommendations](#general-recommendations)  
 
@@ -27,6 +27,22 @@ In addition, a standard TeamHaven authentication cookie can also be used, so tha
 Request content must be UTF-8 encoded and presented as text/json or application/json.
 
 ``Content-Type: application/json; charset=UTF-8``
+
+# User-Agent header
+The API expects that the User-Agent header conforms to the following syntax:
+
+``User-Agent: app=application name; email=contact email address``
+
+Optionally you may also include version information:
+
+``User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com``
+
+*Other User-Agent values will be accepted for minor usage, but sustained usage will result in a ``400 - Bad Request`` response.*
+
+We use this information so we know who is using the Web API and also so we can keep developers informed about upcoming changes and get in touch with them should an application cause any problems.
+
+## User-Agent verification (not implemented)
+To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with ``400 - Bad Request``.
 
 # Status codes
 
@@ -72,17 +88,6 @@ Status codes in the range 500 - 599 indicate that an error occurred on the serve
 
 # HTTP Redirects
 The API uses HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
-
-# User-Agent header
-The API expects that the User-Agent header conforms to the following syntax:
-
-``User-Agent: app=your application name; email=your contact email address``
-
-Optionally you may also include version information:
-
-``User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com``
-
-Other User-Agent values will be tolerated for minor usage, but sustained usage will result in a ``400 - Bad Request`` response.
 
 # API versioning
 
