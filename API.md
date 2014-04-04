@@ -1,5 +1,13 @@
 The Web API is a new REST based interface to key parts of the TeamHaven Server business layer. It is available under the /api URL of a TeamHaven server, and it is available via HTTPS at https://www.teamhaven.com/api.  
 
+1. [Authorization](#authorization)  
+1. [Content-Type header](#content-type-header)  
+1. [Status Codes](#status-codes)  
+1. [HTTP Redirects](#http-redirects)  
+1. [User-Agent header](#user-agent-header)  
+1. [API versioning](#api-versioning)  
+1. [General recommendations](#general-recommendations)  
+
 # Authorisation
 Authorisation is done using the standard HTTP Authorization header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
 
@@ -15,7 +23,7 @@ However, for debugging purposes, it is also possible to provide unencoded creden
 
 In addition, a standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to provide any authorisation information, as their requests will already contain the required cookie. This means it is possible to log into the TeamHaven website and review the output of any GET requests via a web browser, provided it can request and display XML or JSON output.
 
-# Content-Type
+# Content-Type header
 Request content must be UTF-8 encoded and presented as text/json or application/json.
 
 ``Content-Type: application/json; charset=UTF-8``
