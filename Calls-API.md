@@ -14,4 +14,4 @@ Retrieves the Call's questionnaire in manifest format. This format does not cont
 
     GET /api/calls/:id/answers
 
-Retrieves the Call's answers. Will return ``204 - No Content`` if the Call is not in Completed status.
+Retrieves the Call's Answers. Will return ``204 - No Content`` if the Call is not in Completed status.
