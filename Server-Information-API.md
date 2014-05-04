@@ -35,3 +35,6 @@ _Note: No authorization is required for this API call._
   }
 }
 ```
+
+Notes:  
+1. The HttpUrl and HttpsUrl might be a different domain name that the one used in your request. You should always prefer to use the ones in the response, as this will aid migrations between servers. For example, you might connect to `ourcompany.teamhaven.com/api/server`, but get back a response with URLs pointing to a custom `th.ourcompany.com` domain name.
