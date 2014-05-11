@@ -14,8 +14,8 @@ _Note: No authorization is required for this API call._
 {
   Dedicated: true, // If true then this server is dedicated to a single TeamHaven Account
   Name: 'Our Company Name', // The name of this server. If dedicated, then this is the Account Name
-  HttpUrl: 'http://company.teamhaven.com', // The URL to use when connecting via HTTP
-  HttpsURl: 'https://company.teamhaven.com', // The URL to use when connecting via HTTPS
+  HttpUrl: 'http://company.teamhaven.com:80', // The URL to use when connecting via HTTP
+  HttpsURl: 'https://company.teamhaven.com:443', // The URL to use when connecting via HTTPS
   WhiteLabel: false, // If TRUE, then there should be no TeamHaven branding visible while connected to this server
   Theme:
   {
