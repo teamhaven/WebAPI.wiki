@@ -10,22 +10,24 @@ The Web API is a new REST based interface to key parts of the TeamHaven Server b
 1. [General recommendations](#general-recommendations)  
 
 # Authorisation
-Authorisation is done using the standard HTTP `Authorization` header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
+Authorisation is done using the standard HTTP `Authorization` header. There are two authorisation schemes, both of which use the same format for a set of TeamHaven credentials:
 
 `username/account:password`
 
-Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials.
+For maximum compatibility with HTTP, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials.
 
 `Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy`
 
-However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
+However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name.
 
 `Authorization: TeamHaven username/account:password`
 
 In addition, a standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to provide any authorisation information, as their requests will already contain the required cookie. This means it is possible to log into the TeamHaven website and review the output of any GET requests via a web browser, provided it can request and display XML or JSON output.
 
 ## Authorisation on dedicated servers
-Dedicated servers do not require an account to be specified, and any account that is provided will be ignored.
+Dedicated servers do not require an account to be specified, and any account that is provided will be ignored. In such cases, the following Authorization header format is required:
+
+`username:password`
 
 # Content-Type header
 Request content must be UTF-8 encoded and presented as text/json or application/json.
