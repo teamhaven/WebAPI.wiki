@@ -68,10 +68,10 @@ Something was wrong with your request. Check the ``Message`` property of the res
 Make sure that your request is valid - check the headers and the content.
 
 ### 401 - Authorization Required
-Make sure you have provided a valid Authorization header. Make sure that the Username, Password and Account are correct.
+The resource you are trying to access requires authorisation. Make sure you have provided a valid Authorization header, and that the Username, Password and Account are correct.
 
 ### 403 - Not Authorized
-The credentials contained in the Authorization header to not permit access to the requested resource.
+The credentials contained in the Authorization header do not permit access to the requested resource.
 
 ### 404 - Not Found
 The requested resource could not be found. Make sure the URL is correct, and if it is, make sure that the ID of the resource you are trying to access is also correct. Eg:  
@@ -84,7 +84,7 @@ The requested resource could not be found. Make sure the URL is correct, and if 
 The resource you are trying to access has been deprecated and subsequently removed from the API. Update your application to use the latest version of the API.
 
 ### 429 - Too Many Requests
-The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.
+The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.  
 *Not currently implemented*
 
 ## 5xx - Server-side error responses
@@ -98,23 +98,24 @@ The API uses HTTP redirection where appropriate. Clients should assume that any 
 ## The Accept header (Not implemented)
 The API uses the Accept header to allow applications to identify a version-specific format of a resource:
 
-``Accept: application/vnd.teamhaven+json; v=1`` - This requests version 1 of a resource representation to be returned in JSON encoding.
+`Accept: application/vnd.teamhaven+json; v=1` - This requests version 1 of a resource representation to be returned in JSON encoding.
 
-In cases where the Accept header is not specified, or a generic MIME type such as ``application/json`` is requested, then the API will always use the most recent version.
+In cases where the Accept header is not specified, or a generic MIME type such as `application/json` is requested, then the most recent version of API will be used.
 
-Other values of the Accept header may result in a ``406 - Not Acceptable`` response.
+Other values of the Accept header may result in a `406 - Not Acceptable` response.
 
 ## URLs and status codes
-Wherever possible, TeamHaven will use the same URL for the same resource between all API versions. For instance, API v1 and API v2 will both use ``/api/calls/:id`` to access a Call. However, v2 of the API may return a different representation of the Call - perhaps there will be additional fields, perhaps the structure will have changed. To select between the two different representations, use the ``Accept`` header described above.
+Wherever possible, TeamHaven will use the same URL for the same resource between all API versions. For instance, API v1 and API v2 will both use `/api/calls/:id` to access a Call. However, v2 of the API may return a different representation of the Call. To select between the two different representations, use the `Accept` header described above.
 
-In situations where a part of the API has been removed, the API will return a ``410 - Gone`` response, indicating that the resource no longer exists.
+In situations where a part of the API has been removed, the API will return a `410 - Gone` response, indicating that the resource no longer exists.
 
-If the API has been moved to a different URL, then the server will respond with ``301 - Moved Permanently`` and the ``Location`` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevant parts of the API documentation and update your application accordingly.
+If the API has been moved to a different URL, then the server will respond with `301 - Moved Permanently` and the `Location` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevant parts of the API documentation and update your application accordingly.
 
 # Domain name and Protocol selection
 Servers may be visible via a variety of domain names and protocols. The [Server Information](server-information-api) API returns information that can be used to determine the canonical domain name and protocol that should be used to contact it. When validating a domain name provided by a user, clients may use this API to determine it's validity. Clients should use the HTTPS variant whenever possible, falling back to HTTP when HTTPS is not available.
 
 # General recommendations
 1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
-2. Be prepared for the API to return 301 and 302 redirect responses and resubmit your request to the new location. Perhaps flag 301 responses to a developer so they know that they are aware the application is using deprecated URLs.
-3. Never assume that your API call will succeed - always check the response status code.
+1. Be prepared for the API to return `301` and `302` redirect responses and resubmit your request to the new location.
+1. Perhaps flag `301` responses to a developer so they know that they are aware the application is using deprecated URLs.
+1. Never assume that your API call will succeed - always check the response status code.
