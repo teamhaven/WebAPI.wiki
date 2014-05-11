@@ -1,4 +1,4 @@
-The Web API is a new REST based interface to key parts of the TeamHaven Server business layer. It is available under the /api URL of a TeamHaven server, and it is available via HTTPS at https://www.teamhaven.com/api.  
+The Web API is a new REST based interface to key parts of the TeamHaven Server business layer. It is available under the /api URL of a TeamHaven server.  
 
 1. [Authorization](#authorization)  
 1. [Content-Type header](#content-type-header)  
@@ -6,22 +6,26 @@ The Web API is a new REST based interface to key parts of the TeamHaven Server b
 1. [Status Codes](#status-codes)  
 1. [HTTP Redirects](#http-redirects)  
 1. [API versioning](#api-versioning)  
+1. [Domain name and Protocol selection](#domain-name-and-protocol-selection)
 1. [General recommendations](#general-recommendations)  
 
 # Authorisation
-Authorisation is done using the standard HTTP Authorization header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
+Authorisation is done using the standard HTTP `Authorization` header. There are two authorisation schemes, both of which use the same basic format for a set of TeamHaven credentials:
 
-``username/account:password``
+`username/account:password`
 
 Typically, authorisation should be performed with HTTP Basic authorisation, using Base64 encoded TeamHaven credentials.
 
-``Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy``
+`Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy`
 
 However, for debugging purposes, it is also possible to provide unencoded credentials using "TeamHaven" as the authentication scheme name rather than "Basic".
 
-``Authorization: TeamHaven username/account:password``
+`Authorization: TeamHaven username/account:password`
 
 In addition, a standard TeamHaven authentication cookie can also be used, so that if web pages on the TeamHaven website wish to use the WebAPI, they may do so without having to provide any authorisation information, as their requests will already contain the required cookie. This means it is possible to log into the TeamHaven website and review the output of any GET requests via a web browser, provided it can request and display XML or JSON output.
+
+## Authorisation on dedicated servers
+Dedicated servers do not require an account to be specified, and any account that is provided will be ignored.
 
 # Content-Type header
 Request content must be UTF-8 encoded and presented as text/json or application/json.
@@ -106,6 +110,9 @@ Wherever possible, TeamHaven will use the same URL for the same resource between
 In situations where a part of the API has been removed, the API will return a ``410 - Gone`` response, indicating that the resource no longer exists.
 
 If the API has been moved to a different URL, then the server will respond with ``301 - Moved Permanently`` and the ``Location`` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevant parts of the API documentation and update your application accordingly.
+
+# Domain name and Protocol selection
+Servers may be visible via a variety of domain names and protocols. The [Server Information](server-information-api) API returns information that can be used to determine the canonical domain name and protocol that should be used to contact it. When validating a domain name provided by a user, clients may use this API to determine it's validity. Clients should use the HTTPS variant whenever possible, falling back to HTTP when HTTPS is not available.
 
 # General recommendations
 1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
