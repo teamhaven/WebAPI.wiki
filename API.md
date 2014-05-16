@@ -30,7 +30,7 @@ Dedicated servers do not require an account to be specified, and any account tha
 `username:password`
 
 # Content-Type header
-Request content must be UTF-8 encoded and presented as text/json or application/json.
+Request content must be UTF-8 encoded and presented as `application/json`.
 
 ``Content-Type: application/json; charset=UTF-8``
 
