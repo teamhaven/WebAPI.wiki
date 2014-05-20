@@ -19,3 +19,4 @@ The [[API overview|API]] is essential reading to understand the basic principals
 1. [[Calls API|Calls-API]]
 1. [[Projects API|Projects-API]]
 1. [[Server information API|Server-information-API]]
+1. [[Integration events API|Integration-events-API]]
