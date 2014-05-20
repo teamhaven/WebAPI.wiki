@@ -24,9 +24,13 @@ This will return a simple JSON object containing an authorisation token and an e
 
 The application can continue to use the token without requesting a new one until the expiry time has passed, at which point the token will cease to operate and a new one must be obtained.
 
-## IntegrationEvent instances
+## Retrieving messages from the queue
+See the standard Microsoft Windows Azure Storage Queue documentation for full information.
 
-The JSON representation of an IntegrationEvent looks like this:
+Once a CloudQueue instance has been created, `GetMessage` can be used to retrieve the next message from the queue. Once a message has been successfully processed, use `DeleteMessage` to remove it from the queue. 
+
+## IntegrationEvent instances
+The contents of messages in the event queue are JSON UTF-8 strings. The JSON representation of an IntegrationEvent looks like this:
 
 ```javascript
 {
