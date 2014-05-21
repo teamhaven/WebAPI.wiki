@@ -7,7 +7,7 @@ Before it can process messages from the event queue, an application must first o
 
     GET /api/events/authorisation
 
-This will return a simple JSON object containing all the necessary connectivity and authorisation information needed to retrieve events from the queue.
+This will return a simple JSON object:
 
 ```javascript
 {
