@@ -42,9 +42,9 @@ The contents of messages in the event queue are JSON UTF-8 strings. The JSON rep
 ```
 
 The following ObjectType values may appear:
-- `9` Object is a Call
+- `7` Object is a User *(Not currently implemented)*
 - `10` Object is a Project Target *(Not currently implemented)*
-- `11` Object is a User *(Not currently implemented)*
+- `12` Object is a Call
 
 The following EventType values may appear:
 - `1` Object was created *(Not currently implemented)*
