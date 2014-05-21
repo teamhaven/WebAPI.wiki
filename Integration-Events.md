@@ -34,8 +34,8 @@ The contents of messages in the event queue are JSON UTF-8 strings. The JSON rep
 
 ```javascript
 {
-  Object: { ObjectType: 9, ObjectID: 12345 }, // The object that was changed
-  EventType: 3                                // What kind of change was made
+  Object: { ObjectType: 12, ObjectID: 12345 }, // The object that was changed
+  EventType: 4                                // What kind of change was made
   User: { AccountID: 23, UserID: 45 },        // Who made the change
   Timestamp: '2014-05-22T01:41:59.4187326Z'   // When the change occurred
 }
