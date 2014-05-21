@@ -3,7 +3,7 @@ Integration Events provide an easy way to ensure that a third party system is ke
 Integration Events are exposed through a Microsoft Windows Azure queue. When an update is made, TeamHaven adds a new message containing a JSON representation of an IntegrationEvent instance to the queue. The IntegrationEvent contains information identifying the changed object's type and unique identifier which can in turn be used by the third party system to determine what action should be taken.
 
 ## Authorisation
-Before it can process messages from the event queue, an application must first obtain an authorisation token:
+Before it can process messages from the event queue, an application must first obtain an authorisation token. A token and all the other necessary connection information can be obtained using the following API call:
 
     GET /api/events/authorisation
 
