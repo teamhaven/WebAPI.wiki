@@ -1,24 +1,24 @@
-Integration events provide an easy way to ensure that a third party system is kept up to date with changes made to Answers, Calls, Targets and Users in TeamHaven.
+Integration Events provide an easy way to ensure that a third party system is kept up to date with changes made to Answers, Calls, Targets and Users in TeamHaven.
 
-Integration events are exposed through a Microsoft Windows Azure queue. When an update is made, TeamHaven adds a new message containing a JSON representation of an IntegrationEvent instance to the queue. The IntegrationEvent contains information identifying the changed object's type and unique identifier which can in turn be used by the third party system to determine what action should be taken.
-
-Each TeamHaven Account has it's own event queue which is present at the following URL:
-
-`http://teamhaven.queue.core.windows.net/events-:id`
-
-Where `id` is your Account's unique Account ID.
+Integration Events are exposed through a Microsoft Windows Azure queue. When an update is made, TeamHaven adds a new message containing a JSON representation of an IntegrationEvent instance to the queue. The IntegrationEvent contains information identifying the changed object's type and unique identifier which can in turn be used by the third party system to determine what action should be taken.
 
 ## Authorisation
 Before it can process messages from the event queue, an application must first obtain an authorisation token:
 
     GET /api/events/authorisation
 
-This will return a simple JSON object containing an authorisation token and an expiry time: 
+This will return a simple JSON object containing all the necessary connectivity and authorisation information needed to retrieve events from the queue.
 
 ```javascript
 {
-  Token: '242342423-234-23-423-4-234-2342342-4234',
-  Expires: '3234234234234234234'
+  Token: '?sv=2014-02-14&si=ThirdPartyAccess&sig=hblA4fGlhx4m%2FOcbeS5vlzHceMv7l78bvClRoTaQHMQ%3D',
+  Expires: '2014-05-22T01:41:59.4187326Z',
+  QueueName: 'events-1234',
+  StorageUri:
+  {
+    PrimaryUri: 'https://teamhaven.queue.core.windows.net',
+    SecondaryUri: 'https://teamhaven-secondary.queue.core.windows.net'
+  }
 }
 ```
 
