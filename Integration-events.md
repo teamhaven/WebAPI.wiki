@@ -22,7 +22,7 @@ This will return a simple JSON object containing all the necessary connectivity 
 }
 ```
 
-The application can continue to use the token without requesting a new one until the expiry time has passed, at which point the token will cease to operate and a new one must be obtained.
+The application can continue to use the token without requesting a new one until the expiry time has passed, at which point the token will cease to operate and a new one must be obtained. It is recommended that the application renews the token at least 5 minutes before it expires avoid any access problems.
 
 ## Retrieving messages from the queue
 See the standard Microsoft Windows Azure Storage Queue documentation for full information.
