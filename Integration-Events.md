@@ -52,3 +52,5 @@ The following EventType values may appear:
 - `3` Object was deleted *(Not currently implemented)*
 - `4` Call's Answers were Created or Updated
 
+## Example code
+[Example 2](https://github.com/teamhaven/WebAPI/tree/master/Examples/Example2) in the WebAPI GitHub repository shows how to process Integration Events.
