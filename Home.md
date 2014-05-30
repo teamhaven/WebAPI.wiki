@@ -13,7 +13,7 @@ The [[API overview|API]] is essential reading to understand the basic principals
 1. [[Search API|Search-API]]
 1. [[Localisation API|Localisation-API]]
 1. [[Stats API|Stats-API]]
-1. [[Android API|Android-API]]
+1. [[Platform API|Platform-API]]
 1. [[Users API|Users-API]]
 1. [[Targets API|Targets-API]]
 1. [[Calls API|Calls-API]]
