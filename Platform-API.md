@@ -1,4 +1,4 @@
-The Android API provides TeamHaven Mobile for Android with specialised interface.
+The Platform API provides TeamHaven Mobile with platform-specific information.
 
     GET /api/platforms/android/version
 
