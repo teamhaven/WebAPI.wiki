@@ -35,7 +35,7 @@ Request content must be UTF-8 encoded and presented as `application/json`.
 ``Content-Type: application/json; charset=UTF-8``
 
 # User-Agent header
-The API expects that the User-Agent header conforms to the following syntax:
+The API expects the User-Agent header to conform to the following syntax:
 
 ``User-Agent: app=application name; email=contact email address``
 
