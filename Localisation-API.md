@@ -18,10 +18,10 @@ Lists the localised text for a set of labels.
   <dd>
       An optional platform identifier that filters the results to just those flagged as required by the given platform:
       <ul>
-        <li><code>pocketpc</code>Windows Mobile</li>
-        <li><code>android</code>Google Android</li>
-        <li><code>windows8</code>Windows RT and Windows 8</li>
-        <li><code>ios</code>Apple iOS</li>
+        <li><code>pocketpc</code> - Windows Mobile</li>
+        <li><code>android</code> - Google Android</li>
+        <li><code>windows8</code> - Windows RT and Windows 8</li>
+        <li><code>ios</code> - Apple iOS</li>
       </ul>
   </dd>
 </dl>
