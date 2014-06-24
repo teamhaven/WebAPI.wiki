@@ -1,4 +1,4 @@
-1. [[API overview|API]]
+## [[API overview|API]]
 
 ## APIs
 1. [[Collector API|Collector-API]]
