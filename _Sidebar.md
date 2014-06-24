@@ -1,3 +1,6 @@
+1. [[API overview|API]]
+
+## APIs
 1. [[Collector API|Collector-API]]
 1. [[Logging API|Log-API]]
 1. [[Auditing API|Audit-API]]
