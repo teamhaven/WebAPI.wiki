@@ -32,23 +32,23 @@ Dedicated servers do not require an account to be specified, and any account tha
 # Content-Type header
 Request content must be UTF-8 encoded and presented as `application/json`.
 
-``Content-Type: application/json; charset=UTF-8``
+`Content-Type: application/json; charset=UTF-8`
 
 # User-Agent header
 The API expects the User-Agent header to conform to the following syntax:
 
-``User-Agent: app=application name; email=contact email address``
+`User-Agent: app=application name; email=contact email address`
 
 Optionally you may also include version information:
 
-``User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com``
+`User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com`
 
-*Other User-Agent values will be accepted for minor usage, but sustained usage will result in a ``400 - Bad Request`` response.*
+*Other User-Agent values will be accepted for minor usage, but sustained usage will result in a `400 - Bad Request` response.*
 
 We use this information so we know who is using the Web API and also so we can keep developers informed about upcoming changes and get in touch with them should an application cause any problems.
 
 ## User-Agent verification (not implemented)
-To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with ``400 - Bad Request``.
+To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with `400 - Bad Request`.
 
 # Status codes
 
