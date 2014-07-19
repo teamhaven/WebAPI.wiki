@@ -1,6 +1,6 @@
 The Server Information API returns a set of information about a TeamHaven server.
 
-This API can also be used to ensure that a given URL is actually a TeamHaven server - If a `404 - Not Found` status code is received, then it's not a TeamHaven server.
+This API can be used to check that a given domain name is actually hosted by a TeamHaven server. If a `404 - Not Found` status code is received, then it's not a TeamHaven server. This can be useful when validating domain names entered by users.
 
 ## Server Information
 
