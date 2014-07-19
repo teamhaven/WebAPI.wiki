@@ -47,8 +47,9 @@ Optionally you may also include version information:
 
 We use this information so we know who is using the Web API and also so we can keep developers informed about upcoming changes and get in touch with them should an application cause any problems.
 
-## User-Agent verification (not implemented)
-To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with `400 - Bad Request`.
+## User-Agent verification
+To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with `400 - Bad Request`.  
+_User-Agent verification is not yet implemented._
 
 # Status codes
 
