@@ -85,6 +85,9 @@ The requested resource could not be found. Make sure the URL is correct, and if 
 ### 410 - Gone
 The resource you are trying to access has been deprecated and subsequently removed from the API. Update your application to use the latest version of the API.
 
+### 422 - Unprocessable Entity
+The request was correctly structured, but semantically invalid. Eg, trying to submit a Questionnaire with invalid Answers, or attempting to create a User without a Username. Check the response body for more information about what went wrong.
+
 ### 429 - Too Many Requests
 The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.  
 *Not currently implemented*
