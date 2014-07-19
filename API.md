@@ -69,10 +69,10 @@ Resource has temporarily been moved to a different location, resubmit your reque
 Something was wrong with your request. Check the ``Message`` property of the response for more information about what was wrong.
 Make sure that your request is valid - check the headers and the content.
 
-### 401 - Authorization Required
-The resource you are trying to access requires authorisation. Make sure you have provided a valid Authorization header, and that the Username, Password and Account are correct.
+### 401 - Unauthorized
+The resource you are trying to access requires authorisation and you have not provided any credentials. Make sure you have provided a valid Authorization header, and that the Username, Password and Account are correct.
 
-### 403 - Not Authorized
+### 403 - Forbidden
 The credentials contained in the Authorization header do not permit access to the requested resource.
 
 ### 404 - Not Found
