@@ -1,4 +1,4 @@
-The Server Information API returns a set of information about the server. This API can also be used to ensure that a given URL is actually a TeamHaven server - If a `404 - NOT FOUND` status code is returned, then it's not a TeamHaven server.
+The Server Information API returns a set of information about the server. This API can also be used to ensure that a given URL is actually a TeamHaven server - If a `404 - Not Found` status code is received, then it's not a TeamHaven server.
 
 ## Server Information
 
