@@ -117,7 +117,11 @@ In situations where a part of the API has been removed, the API will return a `4
 If the API has been moved to a different URL, then the server will respond with `301 - Moved Permanently` and the `Location` header of the response will indicate the new URL. If your application starts receiving 301 responses, then please review the relevant parts of the API documentation and update your application accordingly.
 
 # Domain name and Protocol selection
-Servers may be visible via a variety of domain names and protocols. The [Server Information](server-information-api) API returns information that can be used to determine the canonical domain name and protocol that should be used to contact it. When validating a domain name provided by a user, clients may use this API to determine it's validity. Clients should use the HTTPS variant whenever possible, falling back to HTTP when HTTPS is not available.
+Servers may be visible via a variety of domain names and protocols. The [Server Information](server-information-api) API returns information that can be used to determine the canonical domain name and protocol that should be used to contact it.
+
+When validating a domain name provided by a user, clients may use the Server Information API to determine it's validity. Eg: `GET http://<userdomainname>/api/server` and/or `GET https://domainname/api/server`. If you get a `200 - OK` response, then the domain name is a TeamHaven server.
+
+When the Server Information API returns both an HTTP and an HTTPS endpoint, clients should use the HTTPS variant.
 
 # General recommendations
 1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
