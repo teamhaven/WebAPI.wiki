@@ -124,5 +124,5 @@ If the API returns both an HTTP and an HTTPS endpoint, it is recommended that cl
 # General recommendations
 1. Always use HTTPS when connecting to the API to prevent your credentials from being intercepted by packet-sniffers.
 1. Be prepared for the API to return `301` and `302` redirect responses and resubmit your request to the new location.
-1. Perhaps flag `301` responses to a developer so they know that they are aware the application is using deprecated URLs.
+1. Flag `301` responses to a developer so they are aware that the application is using deprecated URLs.
 1. Never assume that your API call will succeed - always check the response status code.
