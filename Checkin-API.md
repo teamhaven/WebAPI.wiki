@@ -1,5 +1,7 @@
 Checkins allow a user to send status updates about a specific call to the server without having to complete the call itself.
 
+Checkins are intended to be delivered asynchronously, in the background rather than being batched up and sent as part of a TeamHaven Mobile synchronisation process. The intended use case is to provide close to real-time information to office staff about where reps are and which calls are underway.
+
     POST /api/user/calls/:id/checkins
 
 Send a status update.
