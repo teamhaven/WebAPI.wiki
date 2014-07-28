@@ -43,6 +43,6 @@ Send a status update.
 
 List the checkins made against the call.
 
-    DELETE /api/user/calls/:id/checkins
+    DELETE /api/calls/:id/checkins
 
 Delete all the user's checkins for the call.
