@@ -12,6 +12,7 @@
 1. [[Users API|Users-API]]
 1. [[Targets API|Targets-API]]
 1. [[Calls API|Calls-API]]
+1. [[Answers API|Answers-API]]
 1. [[Projects API|Projects-API]]
 1. [[Server information API|Server-information-API]]
 1. [[Integration Events|Integration-Events]]
