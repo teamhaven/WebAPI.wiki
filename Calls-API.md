@@ -1,4 +1,4 @@
-The Calls API provides access to TeamHaven's Call Management functionality.
+The Calls API provides access to TeamHaven's Call Management functionality. To access the answers from completed calls, use the [Answers API](Answers-API).
 
     GET /api/calls/:id[?schema=true]
 
