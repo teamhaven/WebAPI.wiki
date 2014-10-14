@@ -16,6 +16,8 @@ Retrieves the Project with the specified Project ID.
 
     POST /api/projects
 
+#### Request
+
 ```javascript
 {
   Name: "My project",
@@ -23,6 +25,9 @@ Retrieves the Project with the specified Project ID.
   Reference: "ABC123",
 }
 ````
+#### Response
+
+TODO
     
 ### Get project settings
 
