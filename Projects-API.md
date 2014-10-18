@@ -53,7 +53,9 @@ TODO
   MobileGroupingAttributeID: 12,
   RetainCompletedCalls: true,
   CheckinsEnabled: true,
-  DefaultCountry: 'GB'
+  DefaultCountry: 'GB',
+
+  IncludedInPayroll: true
 }
 ```
 
