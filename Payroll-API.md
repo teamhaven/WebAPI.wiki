@@ -14,7 +14,7 @@ Deleting a Project's pay rates will exclude the Project from payroll reports.
 
 ## Project Target pay rates
 
-A Project Target can have their own rates of pay which override the Project's pay rates.
+Individual Project Target can have their own rates of pay which override the Project's pay rates.
 
 ### Get a Project Target's pay rates
 
