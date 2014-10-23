@@ -5,31 +5,8 @@ The Projects API gives access to TeamHaven's Project Management functionality.
     GET /api/projects
 
 Enumerates a list of the Projects which the user has access to. Only active projects which have not been archived are returned.
-
-### Project details
-
-    GET /api/projects/:id
-
-Retrieves the Project with the specified Project ID.
-
-### Create new project
-
-    POST /api/projects
-
-#### Request
-
-```javascript
-{
-  Name: "My project",
-  Description: "This is a demo project",
-  Reference: "ABC123",
-}
-````
-#### Response
-
-TODO
     
-### Get project settings
+### Get project details & settings
 
     GET /api/projects/:id
 
@@ -59,12 +36,25 @@ TODO
 }
 ```
 
-### Update project settings
+### Update project details & settings
 
     PUT /api/projects/:id
 
+### Create new project
+
+    POST /api/projects
+
 #### Request
-As above.
+
+```javascript
+{
+  Name: "My project",
+  Description: "This is a demo project",
+  Reference: "ABC123",
+}
+````
+
+## Project Theme
 
 ### Get project theme
 
@@ -74,13 +64,29 @@ As above.
 
 ````javascript
 {
-    AccentBackgroundColor: #0081c6,
-    AccentForegroundColor: #ffffff,
-    AccentBorderColor: #008186,
-    BoxBackgroundColor: #ffffff
+    AccentBackgroundColor: '#0081c6',
+    AccentForegroundColor: '#ffffff',
+    AccentBorderColor: '#008186',
+    BoxBackgroundColor: '#ffffff'
 }
 ````
 
-### Set project theme
+### Update project theme
 
     PUT /api/projects/:id/theme
+
+### Reset project theme
+
+    DELETE /api/projects/:id/theme
+
+Resets the Project's theme so that the Account's theme is used instead.
+
+## Project Pay Rates
+
+### Get project pay rates
+
+    GET /api/projects/:id/payrates
+
+### Update project pay rates
+
+    PUT /api/projects/:id/payrates
