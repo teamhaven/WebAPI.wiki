@@ -31,7 +31,7 @@ TODO
     
 ### Get project settings
 
-    GET /api/projects/:id/settings
+    GET /api/projects/:id
 
 #### Response
 
@@ -61,8 +61,26 @@ TODO
 
 ### Update project settings
 
-    PUT /api/projects/:id/settings
+    PUT /api/projects/:id
 
 #### Request
+As above.
 
-The request can contain all or part of the same JSON structure as the GET response. If an element is not specified, then it is not changed.
+### Get project theme
+
+    GET /api/projects/:id/theme
+
+#### Response
+
+````javascript
+{
+    AccentBackgroundColor: #0081c6,
+    AccentForegroundColor: #ffffff,
+    AccentBorderColor: #008186,
+    BoxBackgroundColor: #ffffff
+}
+````
+
+### Set project theme
+
+    PUT /api/projects/:id/theme
