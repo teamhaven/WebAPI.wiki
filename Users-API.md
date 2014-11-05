@@ -34,14 +34,34 @@ Returns an array of Users that match the specified search criteria.
 ### Query String parameters
 
 <dl>
-<dt>Role</dt>
+<dt>role</dt>
 <dd>Only return Users with the specified Role.</dd>
-<dt>LowestRole</dt>
+<dt>lowestrole</dt>
 <dd>Only return Users with the specified Role or a higher one.</dd>
-<dt>HighestRole</dt>
+<dt>highestrole</dt>
 <dd>Only return Users with the specified Role or a lower one.</dd>
 </dl>
 
 ## Find users closest to the specified position
 
     GET /api/users/closest?position=:latlng&radius:r[&incumbent=:u]
+
+Returns an array of up to 5 Collectors who are the closest to the specified position.
+
+### Query String parameters
+
+<dl>
+<dt>position</dt>
+The latitude and longitude centre of the search area. Must be specified as a pair of floating point numbers using ',' as a separator and '.' as the decimal point. Eg: `12.4323,-23.213`.
+<dd></dd>
+
+<dt>radius</dt>
+<dd>
+The search radius, specified in miles.
+</dd>
+
+<dt>incumbent</dt>
+<dd>
+The UserID of a User who should always be included in the list of results, even if they do not meet the search criteria.
+</dd>
+</dl>
