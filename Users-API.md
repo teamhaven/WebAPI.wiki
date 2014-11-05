@@ -1,11 +1,11 @@
 The Users API provides access to the User Management functionality of TeamHaven.
 
-[Get an existing user](#get-an-existing-user)  
-[Create a new user](#create-a-new-user)  
-[Delete an existing user](#delete-an-existing-user)  
-[Update an existing user](#update-an-existing-user)  
-[User search](#user-search)
-[Find users closest to the specified position](#find-users-closest-to-the-specified-position)  
+* [Get an existing user](#get-an-existing-user)  
+* [Create a new user](#create-a-new-user)  
+* [Delete an existing user](#delete-an-existing-user)  
+* [Update an existing user](#update-an-existing-user)  
+* [User search](#user-search)  
+* [Find users closest to the specified position](#find-users-closest-to-the-specified-position)  
 
 ## Get an existing user
 
