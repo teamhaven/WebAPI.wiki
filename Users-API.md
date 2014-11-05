@@ -44,7 +44,6 @@ Returns an array of Users that match the specified search criteria.
 
 Role values are:
 
-`0` - Any  
 `1` - Administrator  
 `2` - Collector  
 `3` - Project Manager  
