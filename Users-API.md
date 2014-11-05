@@ -52,7 +52,7 @@ Returns an array of up to 5 Collectors who are the closest to the specified posi
 
 <dl>
 <dt>position</dt>
-The latitude and longitude centre of the search area. Must be specified as a pair of floating point numbers using ',' as a separator and '.' as the decimal point. Eg: `12.4323,-23.213`.
+The latitude and longitude centre of the search area. Must be specified as a pair of floating point numbers using ',' as a separator and '.' as the decimal point. Eg: 12.4323,-23.213.
 <dd></dd>
 
 <dt>radius</dt>
