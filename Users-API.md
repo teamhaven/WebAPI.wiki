@@ -42,6 +42,15 @@ Returns an array of Users that match the specified search criteria.
 <dd>Only return Users with the specified Role or a lower one.</dd>
 </dl>
 
+Role values are:
+
+`0` - Any  
+`1` - Administrator  
+`2` - Collector  
+`3` - Project Manager  
+`4` - Client  
+`5` - Field Manager  
+
 ## Find users closest to the specified position
 
     GET /api/users/closest?position=:latlng&radius:r[&incumbent=:u]
