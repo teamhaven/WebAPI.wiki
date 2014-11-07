@@ -90,3 +90,19 @@ Resets the Project's theme so that the Account's theme is used instead.
 ### Update project pay rates
 
     PUT /api/projects/:id/payrates
+
+## Project Security
+
+### Get the list of users with access
+
+    GET /api/projects/:id/users
+
+Returns the list of Users who have access to the Project.
+
+### Set the list of users with access
+
+    POST /api/projects/:id/users
+
+This replaces the current set of Users with access with the list provided.
+
+_Note: This API does not affect Collectors, as their access is governed by whether they have been assigned to Calls or Targets in the Project._
