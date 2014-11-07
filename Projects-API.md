@@ -62,14 +62,14 @@ Enumerates a list of the Projects which the user has access to. Only active proj
 
 #### Response
 
-````javascript
+```javascript
 {
     AccentBackgroundColor: '#0081c6',
     AccentForegroundColor: '#ffffff',
     AccentBorderColor: '#008186',
     BoxBackgroundColor: '#ffffff'
 }
-````
+```
 
 ### Update project theme
 
@@ -104,5 +104,11 @@ Returns the list of Users who have access to the Project.
     POST /api/projects/:id/users
 
 This replaces the current set of Users with access with the list provided.
+
+#### Request
+
+```javascript
+TODO
+```
 
 _Note: This API does not affect Collectors, as their access is governed by whether they have been assigned to Calls or Targets in the Project._
