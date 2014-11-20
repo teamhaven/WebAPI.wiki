@@ -49,7 +49,8 @@ We use this information so we know who is using the Web API and also so we can k
 
 ## User-Agent verification
 To ensure the validity of the email address supplied in the User-Agent header, it will occasionally receive automated emails that require a confirmation link to be clicked on. If three successive attempts to verify the email address fail, then the API will start responding with `400 - Bad Request`.  
-_User-Agent verification is not yet implemented._
+
+_Note: User-Agent verification has not been implemented yet._
 
 # Status codes
 
@@ -79,9 +80,9 @@ The credentials contained in the Authorization header do not permit access to th
 ### 404 - Not Found
 The requested resource could not be found. Make sure the URL is correct, and if it is, make sure that the ID of the resource you are trying to access is also correct. Eg:  
 
-``/api/call/1234`` - This is incorrect because the API URL is ``/api/calls`` (not ``/api/call``).
+`/api/call/1234` - This is incorrect because the API URL is `/api/calls` (not `/api/call`).
 
-``/api/calls/4567`` - This might return 404 because Call ID 4567 does not exist.
+`/api/calls/4567` - This might return 404 because Call ID 4567 does not exist.
 
 ### 410 - Gone
 The resource you are trying to access has been deprecated and subsequently removed from the API. Update your application to use the latest version of the API.
