@@ -22,7 +22,7 @@ The Answer's value will be in an additional property which is named after the ty
 
 Depending on how you need to process this information, it might be sufficient to identify relevant answers based purely on which Answer value property they have. Eg, you can identify the answers to all Picture questions by simply checking to see if there is a `Picture` property.
 
-In more complex scenarios, it will be necessary to cross reference this information with the Questionnaire's design, which can be obtained via the [[Call API]] or the [[Questionnaire API]].
+In more complex scenarios, it will be necessary to cross reference this information with the Questionnaire's design, which can be obtained via the [[Calls API]] or the [[Questionnaire API]].
 
 ```javascript
 [
