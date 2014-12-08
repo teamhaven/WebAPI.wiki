@@ -8,6 +8,22 @@ Retrieves the Call's Answers. Will return ``204 - No Content`` if the Call is no
 
 #### Response
 
+The response is essentially an array of Answers. Each element in the array will be identified by `QuestionID`, and if the Question was asked on a Grid Form, then there will also be an `ItemID`.
+
+The Answer's value will be in an additional property which is named after the type of Answer. This will be one of the following:
+
+* `Number` - Answer is a number.
+* `Text` - Answer is text.
+* `Choices` - Answer is a list of Choice IDs.
+* `Picture` - Answer is the GUID for a Picture.
+* `Signature` - Answer is the GUID for a Signature.
+* `YesNo` - Answer is either "true" or "false".
+* `DateTime` - Answer is a Date & Time, just a Date or just a Time.
+
+Depending on how you need to process this information, it might be sufficient to identify relevant answers based purely on which Answer value property they have. Eg, you can identify the answers to all Picture questions by simply checking to see if there is a `Picture` property.
+
+In more complex scenarios, it will be necessary to cross reference this information with the Questionnaire's design, which can be obtained via the [[Call API]] or the [[Questionnaire API]].
+
 ```javascript
 [
   {
