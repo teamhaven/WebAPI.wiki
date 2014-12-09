@@ -4,16 +4,18 @@ _Note: This API will certainly be changing soon, so please make sure your code i
 
 ### Get a Picture
 
-    GET /api/accounts/:accountid/pictures/:guid
+    GET /api/pictures/:guid
+
+This retrieves the raw bytes that make up the picture.
 
 ### Update a Picture
 
-    PUT /api/accounts/:accountid/pictures/:guid
+    PUT /api/account/:accountid/pictures/:guid
 
 ### Rotate a Picture
 
-    POST /api/accounts/:accountid/pictures/:guid/rotate
+    POST /api/account/:accountid/pictures/:guid/rotate
 
 ### Censor a Picture
 
-    POST /api/accounts/:accountid/pictures/:guid/censor
+    POST /api/account/:accountid/pictures/:guid/censor
