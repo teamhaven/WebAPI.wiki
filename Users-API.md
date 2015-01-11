@@ -34,12 +34,20 @@ Returns an array of Users that match the specified search criteria.
 ### Query String parameters
 
 <dl>
-<dt>role</dt>
+<dt>Username</dt>
+<dd>Only return Users whose Username matches the specified value ('%' can be used as a wildcard).</dd>
+<dt>DisplayName</dt>
+<dd>Only return Users whose DisplayName matches the specified value ('%' can be used as a wildcard).</dd>
+<dt>Role</dt>
 <dd>Only return Users with the specified Role.</dd>
-<dt>lowestrole</dt>
+<dt>LowestRole</dt>
 <dd>Only return Users with the specified Role or a higher one.</dd>
-<dt>highestrole</dt>
+<dt>HighestRole</dt>
 <dd>Only return Users with the specified Role or a lower one.</dd>
+<dt>Collector</dt>
+<dd>Only return Users who can collect Calls.</dd>
+<dt>UserAttribute.Name</dt>
+<dd>Only return Users whose 'Name' Attribute matches the specified value ('%' can be used as a wildcard). Eg: <code>UserAttribute.Email=richard@teamhaven.com</code></dd>
 </dl>
 
 Role values are:
