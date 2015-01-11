@@ -50,7 +50,7 @@ Only return Targets whose Details match the specified value. `%` can be used as 
 #### ProjectTargetAttribute.Name
 Only return Targets whose `Name` Attribute matches the specified value. `%` can be used as a wildcard. Eg: `ProjectTargetAttribute.City=Paris`.
 
-#### Assigned
+#### Target.Assigned
 If `true` then only return Targets which have been assigned to a User. If `false` then only return Targets which have not been assigned to a User.
 
 ## Assign a User to a Target
