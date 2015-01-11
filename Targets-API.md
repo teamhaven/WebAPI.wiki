@@ -50,8 +50,21 @@ Only return Targets whose Details match the specified value. `%` can be used as 
 #### ProjectTargetAttribute.Name
 Only return Targets whose `Name` Attribute matches the specified value. `%` can be used as a wildcard. Eg: `ProjectTargetAttribute.City=Paris`.
 
-#### Target.Assigned
+#### Assigned
 If `true` then only return Targets which have been assigned to a User. If `false` then only return Targets which have not been assigned to a User.
+
+### Paging and Sorting
+
+The Target Search uses Result Paging semantics, which are controlled through the following Query String parameters:
+
+#### skip
+The number of results to skip before this page of results are returned. The default is 0.
+
+#### take
+The maximum number of results to return. If there are more results available, then the `More` flag will be set to `true` in the JSON response.
+
+#### sort
+The name of a field to sort the results by. The default is `Target.Name`, but can be the name of any of the searchable properties (`Target.Name`, `Target.Details`, `Target.TargetID`, `ProjectTargetAttribute.Name`).
 
 ## Assign a User to a Target
 
