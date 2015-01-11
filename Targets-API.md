@@ -66,6 +66,20 @@ The maximum number of results to return. If there are more results available, th
 #### sort
 The name of a field to sort the results by. The default is `Target.Name`, but can be the name of any of the searchable properties (`Target.Name`, `Target.Details`, `Target.TargetID`, `ProjectTargetAttribute.Name`).
 
+### Response
+
+The response is a Paged Result, which contains two properties. `Items` - An array of the results, `More` - A flag indicating whether there are more results available.
+
+```javascript
+{
+  Items: [
+    { TargetID: 1, Name: 'Store 01', ... },
+    { TargetID: 2, Name: 'Store 02', ... }
+  ],
+  More: false
+}
+```
+
 ## Assign a User to a Target
 
     PUT /api/projects/:p/targets/:t/defaultuser
