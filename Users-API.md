@@ -33,22 +33,26 @@ Returns an array of Users that match the specified search criteria.
 
 ### Query String parameters
 
-<dl>
-<dt>User.Username</dt>
-<dd>Only return Users whose Username matches the specified value. `*` can be used as a wildcard.</dd>
-<dt>User.DisplayName</dt>
-<dd>Only return Users whose DisplayName matches the specified value. `*` can be used as a wildcard.</dd>
-<dt>User.Role</dt>
-<dd>Only return Users with the specified Role.</dd>
-<dt>UserAttribute.Name</dt>
-<dd>Only return Users whose 'Name' Attribute matches the specified value. `*` can be used as a wildcard. Eg: <code>UserAttribute.Email=richard@teamhaven.com</code></dd>
-<dt>LowestRole</dt>
-<dd>Only return Users with the specified Role or a higher one.</dd>
-<dt>HighestRole</dt>
-<dd>Only return Users with the specified Role or a lower one.</dd>
-<dt>Collector</dt>
-<dd>Only return Users who can collect Calls.</dd>
-</dl>
+#### User.Username
+Only return Users whose Username matches the specified value. `*` can be used as a wildcard.
+
+#### User.DisplayName
+Only return Users whose DisplayName matches the specified value. `*` can be used as a wildcard.
+
+#### User.Role
+Only return Users with the specified Role.
+
+#### UserAttribute.Name
+Only return Users whose 'Name' Attribute matches the specified value. `*` can be used as a wildcard. Eg: <code>UserAttribute.Email=richard@teamhaven.com</code>
+
+#### LowestRole
+Only return Users with the specified Role or a higher one.
+
+#### HighestRole
+Only return Users with the specified Role or a lower one.
+
+####Collector
+Only return Users who can collect Calls.
 
 Role values are:
 
@@ -66,18 +70,11 @@ Returns an array of up to 5 Collectors who are the closest to the specified posi
 
 ### Query String parameters
 
-<dl>
-<dt>position</dt>
+#### position
 The latitude and longitude centre of the search area. Must be specified as a pair of floating point numbers using ',' as a separator and '.' as the decimal point. Eg: 12.4323,-23.213.
-<dd></dd>
 
-<dt>radius</dt>
-<dd>
+#### radius
 The search radius, specified in miles.
-</dd>
 
-<dt>incumbent</dt>
-<dd>
+#### incumbent
 The UserID of a User who should always be included in the list of results, even if they do not meet the search criteria.
-</dd>
-</dl>
