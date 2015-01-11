@@ -15,15 +15,15 @@ The Project Target API provides access to the Target Management functionality of
 
 Get a Target belonging to the specified Project. If ``schema=true``, then the Project Target's Attribute Schema is included in the response.
 
-## Update an existing Target
-
-    PUT /api/projects/:p/targets/:t
-
-_(Not yet implemented)_
-
 ## Create a new Target
 
     POST /api/projects/:p/targets
+
+_(Not yet implemented)_
+
+## Update an existing Target
+
+    PUT /api/projects/:p/targets/:t
 
 _(Not yet implemented)_
 
