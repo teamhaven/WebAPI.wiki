@@ -39,7 +39,7 @@ _(Not yet implemented)_
 
 ## Assign a User to a Target
 
-    POST /api/projects/:p/targets/:t/defaultuser
+    PUT /api/projects/:p/targets/:t/defaultuser
 
 Assigns the Target to the specified User. The request body must contain the UserID of the user to assign.
 
