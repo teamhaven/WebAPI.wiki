@@ -55,7 +55,7 @@ Only return Users with the specified Role or a lower one.
 Only return Users who can collect Calls.
 
 #### ProjectID
-Only return Users who have access to the specified Project ID. Collectors have access if they have been assigned to any Calls or Targets. Project Managers, Field Managers and Clients must be explicitly given access. Administrators always have access.
+Only return Users who have been granted access to the specified Project. Collectors have access if they have been assigned to any Calls or Targets. Project Managers, Field Managers and Clients must be explicitly given access. _Note: Administrators are not returned in this list, because they always have access to every project._
 
 Role values are:
 
