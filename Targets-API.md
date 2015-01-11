@@ -61,14 +61,17 @@ The Target Search uses Result Paging semantics, which are controlled through the
 The number of results to skip before this page of results are returned. The default is 0.
 
 #### take
-The maximum number of results to return. If there are more results available, then the `More` flag will be set to `true` in the JSON response.
+The maximum number of results to return. The default is 50, the maximum is 500. If there are more results available, then the `More` flag will be set to `true` in the JSON response. 
 
 #### sort
 The name of a field to sort the results by. The default is `Target.Name`, but can be the name of any of the searchable properties (`Target.Name`, `Target.Details`, `Target.TargetID`, `ProjectTargetAttribute.Name`).
 
 ### Response
 
-The response is a Paged Result, which contains two properties. `Items` - An array of the results, `More` - A flag indicating whether there are more results available.
+The response is a Paged Result, which contains two properties.
+
+`Items` - An array of Targets.  
+`More` - A flag indicating whether there are more results available. If more results are available, then they can be obtained by making another request with the same parameters except for `skip`, which should be incremented by the number of results in the Items array.  
 
 ```javascript
 {
