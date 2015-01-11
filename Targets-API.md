@@ -15,15 +15,33 @@ The Project Target API provides access to the Target Management functionality of
 
 Get a Target belonging to the specified Project. If ``schema=true``, then the Project Target's Attribute Schema is included in the response.
 
+## Update an existing Target
+
+    PUT /api/projects/:p/targets/:t
+
+_(Not yet implemented)_
+
+## Create a new Target
+
+    POST /api/projects/:p/targets
+
+_(Not yet implemented)_
+
+## Delete an existing Target
+
+    DELETE /api/projects/:p/targets/:t
+
+_(Not yet implemented)_
+
 ## Target search
 
     GET /api/projects/:p/targets
 
-## Get the User assigned to a Target
+## Assign a User to a Target
 
-    GET /api/projects/:p/targets/:t/defaultuser
+    POST /api/projects/:p/targets/:t/defaultuser
 
-Gets the User assigned to the specified target.
+Assigns the Target to the specified User. The request body must contain the UserID of the user to assign.
 
 ## Remove a Target assignment
 
@@ -31,8 +49,8 @@ Gets the User assigned to the specified target.
 
 Deletes the Target's user assignment and returns it to Unassigned status.
 
-## Assign a User to a Target
+## Get the User assigned to a Target
 
-    POST /api/projects/:p/targets/:t/defaultuser
+    GET /api/projects/:p/targets/:t/defaultuser
 
-Assigns the Target to the specified User. The request body must contain the UserID of the user to assign.
+Gets the User assigned to the specified target.
