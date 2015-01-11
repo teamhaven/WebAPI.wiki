@@ -69,4 +69,4 @@ Deletes the Target's user assignment and returns it to Unassigned status.
 
     GET /api/projects/:p/targets/:t/defaultuser
 
-Gets the User assigned to the specified target.
+Gets the User assigned to the specified target. If the Target is unassigned, this will return an empty JSON object (`{}`).
