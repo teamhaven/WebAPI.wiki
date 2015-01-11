@@ -42,13 +42,13 @@ Returns an array of Targets that match the specified search criteria.
 ### Query String parameters
 
 #### Target.Name
-Only return Targets whose Name matches the specified value. `%` can be used as a wildcard.
+Only return Targets whose Name matches the specified value. `*` can be used as a wildcard.
 
 #### Target.Details
-Only return Targets whose Details match the specified value. `%` can be used as a wildcard.
+Only return Targets whose Details match the specified value. `*` can be used as a wildcard.
 
 #### ProjectTargetAttribute.Name
-Only return Targets whose `Name` Attribute matches the specified value. `%` can be used as a wildcard. Eg: `ProjectTargetAttribute.City=Paris`.
+Only return Targets whose `Name` Attribute matches the specified value. `*` can be used as a wildcard. Eg: `ProjectTargetAttribute.City=Paris`.
 
 #### Assigned
 If `true` then only return Targets which have been assigned to a User. If `false` then only return Targets which have not been assigned to a User.
