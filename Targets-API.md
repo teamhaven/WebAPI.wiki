@@ -1,16 +1,37 @@
-The Project Target API provides access to the Target Managment functionality of TeamHaven.
+The Project Target API provides access to the Target Management functionality of TeamHaven.
+
+* [Get an existing Target](#get-an-existing-target)
+* [Create a new Target](#create-a-new-target)
+* [Update an existing Target](#update-an-existing-target)
+* [Delete an existing Target](#delete-an-existing-target)
+* [Target search](#target-search)
+* [Assign a User to a Target](#assign-a-user-to-a-target)
+* [Remove a Target assignment](#remove-a-target-assignment)
+* [Get the User assigned to a Target](#get-the-user-assigned-to-a-target)
+
+## Get an existing Target
 
     GET /api/projects/:p/targets/:t[?schema=true]
 
 Get a Target belonging to the specified Project. If ``schema=true``, then the Project Target's Attribute Schema is included in the response.
 
+## Target search
+
+    GET /api/projects/:p/targets
+
+## Get the User assigned to a Target
+
     GET /api/projects/:p/targets/:t/defaultuser
 
 Gets the User assigned to the specified target.
 
+## Remove a Target assignment
+
     DELETE /api/projects/:p/targets/:t/defaultuser
 
 Deletes the Target's user assignment and returns it to Unassigned status.
+
+## Assign a User to a Target
 
     POST /api/projects/:p/targets/:t/defaultuser
 
