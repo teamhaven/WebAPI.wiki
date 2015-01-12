@@ -17,13 +17,19 @@ Gets the specified user. If ``schema=true`` is present, then the User's Attribut
 
     PUT /api/users/:u
 
+Updates the specified User. The updated version of the User is returned in the response body.
+
 ## Create a new user
 
     POST /api/users
 
+Creates a new User. The newly created User is returned in the response body. _Note: Currently only Collectors can be created using this method._
+
 ## Delete an existing user
 
     DELETE /api/users/:u
+
+Deletes a User.
 
 ## User search
 
