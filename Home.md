@@ -1,4 +1,4 @@
-The TeamHaven Web API provides a REST-based interface to core TeamHaven functionality.
+The TeamHaven Web API provides an HTTP & JSON based interface to core TeamHaven functionality.
 
 **Please "watch" this repository if you are using the Web API so we can keep you informed of changes.**
 
