@@ -85,7 +85,7 @@ The response is a Paged Result, which contains two properties.
 
 ## Assign a User to a Target
 
-    PUT /api/projects/:p/targets/:t/defaultuser
+    POST /api/projects/:p/targets/:t/defaultuser
 
 Assigns the Target to the specified User. The request body must contain the UserID of the user to assign.
 
