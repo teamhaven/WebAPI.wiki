@@ -106,4 +106,4 @@ Gets the User assigned to the specified target. If the Target is unassigned, thi
 Search for Collectors who meet the Project's Staffing Profile for this Target.
 
 ### Response
-The response is a [Paged Result](Paged Result), where the `Items` property is a list of Users who match the Staff Profile.
+The response is a [Paged Result](Paged Result), where the `Items` property is an array of Users who match the Staff Profile.
