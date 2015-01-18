@@ -69,10 +69,7 @@ The name of a field to sort the results by. The default is `Target.Name`, but ca
 
 ### Response
 
-The response is a Paged Result, which contains two properties.
-
-`Items` - An array of Targets.  
-`More` - A flag indicating whether there are more results available. If more results are available, then they can be obtained by making another request with the same parameters except for `skip`, which should be incremented by the number of results in the Items array.  
+The response is a [Paged Result](Paged Result), where the `Items` array is a list of Targets that match the search criteria:
 
 ```javascript
 {
