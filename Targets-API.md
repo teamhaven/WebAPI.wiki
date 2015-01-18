@@ -8,6 +8,7 @@ The Project Target API provides access to the Target Management functionality of
 * [Assign a User to a Target](#assign-a-user-to-a-target)
 * [Remove a Target assignment](#remove-a-target-assignment)
 * [Get the User assigned to a Target](#get-the-user-assigned-to-a-target)
+* [Search for available users](#search-for-available-users)
 
 ## Get an existing Target
 
@@ -100,3 +101,9 @@ Deletes the Target's user assignment and returns it to Unassigned status.
     GET /api/projects/:p/targets/:t/defaultuser
 
 Gets the User assigned to the specified target. If the Target is unassigned, this will return an empty JSON object (`{}`).
+
+## Search for available Users
+
+    GET /api/projects/:p/targets/:t/users
+
+Search for Collectors who meet the Project's Staffing Profile for this Target.
