@@ -7,7 +7,7 @@ Lists the localised text for a set of labels.
 ### URL parameters
 <dl>
   <dt>culture</dt>
-  <dd>An ISO 639-2 language code, eg <code>en</code>for English, or <code>fr</code> for French.</dd>
+  <dd>An ISO 639-1 language code, eg <code>en</code>for English, or <code>fr</code> for French.</dd>
   <dt>path</dt>
   <dd>Further parts of the path allow a subset of labels to be returned, eg <code>/api/localisation/text/en/CallStatus</code> will return the English translations of all labels beginning with <code>/CallStatus</code>.</dd>
 </dl>
