@@ -1,6 +1,6 @@
-Typically when a Web API method returns a list of objects, the Web API will return a Paged Result, which divides the total response into smaller pages.
+Typically when a Web API method has the potential for returning very large lists of objects, it uses a paging metaphor to limit the number of responses returned in a single request. This helps keep the Web API performant and allows consuming applications to tune the size of their requests according to how the data will be displayed and/or used.
 
-Such methods typically take two extra Query String parameters so that the caller can control which page of results the method should return:
+Such methods typically take two extra Query String parameters so that the caller can control which page of results the API should return:
 
 `Skip` - The number of records to skip past. Default is `0`.  
 `Take` - The number of records to return. Default varies and the maximum value is typically `500`.  
