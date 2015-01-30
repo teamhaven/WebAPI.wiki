@@ -16,23 +16,52 @@ The Project Target API provides access to the Target Management functionality of
 
 Get a Target belonging to the specified Project. If ``schema=true``, then the Project Target's Attribute Schema is included in the response.
 
+### Response
+```javascript
+{
+  "TargetID": 2,
+  "Name": "PC World Swindon",
+  "Details": "Unit 15 Greenbridge Retail Park\r\nDrakes Way\r\nSwindon SN3 3SG",
+  "Attributes": {
+    "Address1": "Unit 15 Greenbridge Retail Park",
+    "Address2": "Drakes Way",
+    "Postcode": "SN3 3SG",
+    "Town": "Swindon"
+  }
+},
+```
+
 ## Create a new Target
 
     POST /api/projects/:p/targets
 
-_(Not yet implemented)_
+Adds a new Target to the Project.
+
+### Request
+
+```javascript
+{
+  "Name": "PC World Swindon",
+  "Attributes": {
+    "Address1": "Unit 15 Greenbridge Retail Park",
+    "Address2": "Drakes Way",
+    "Postcode": "SN3 3SG",
+    "Town": "Swindon"
+  }
+}
+```
 
 ## Update an existing Target
 
     PUT /api/projects/:p/targets/:t
 
-_(Not yet implemented)_
+Updates an existing Target.
 
 ## Delete an existing Target
 
-    DELETE /api/projects/:p/targets/:t
+Delete's a Target.
 
-_(Not yet implemented)_
+    DELETE /api/projects/:p/targets/:t
 
 ## Target search
 
