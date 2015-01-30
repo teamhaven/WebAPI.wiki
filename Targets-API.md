@@ -28,7 +28,7 @@ Get a Target belonging to the specified Project. If ``schema=true``, then the Pr
     "Postcode": "SN3 3SG",
     "Town": "Swindon"
   }
-},
+}
 ```
 
 ## Create a new Target
