@@ -16,7 +16,7 @@ The Project Target API provides access to the Target Management functionality of
 
 Get a Target belonging to the specified Project. If ``schema=true``, then the Project Target's Attribute Schema is included in the response.
 
-### Response
+#### Response
 ```javascript
 {
   "TargetID": 2,
@@ -37,7 +37,7 @@ Get a Target belonging to the specified Project. If ``schema=true``, then the Pr
 
 Adds a new Target to the Project.
 
-### Request
+#### Request
 
 ```javascript
 {
