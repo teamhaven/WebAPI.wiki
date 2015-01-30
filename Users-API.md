@@ -23,7 +23,9 @@ Updates the specified User. The updated version of the User is returned in the r
 
     POST /api/users
 
-Creates a new User. The newly created User is returned in the response body. _Note: Currently only Collectors can be created using this method._
+Creates a new User. The newly created User is returned in the response body.
+
+_Note: Currently only Collectors can be created using this method._
 
 ## Delete an existing user
 
