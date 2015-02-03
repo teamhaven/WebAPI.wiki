@@ -24,7 +24,7 @@ Send a status update.
 <dl>
   <dt>Type</dt>
   <dd>
-    The type of checkin being posted:
+    Optional type of checkin being posted. If omitted, then `Status update` is assumed.
     <ul>
       <li><code>1</code> Arrival - Marks the visit as "In progress"</li>
       <li><code>2</code> Departure - Marks the visit as "Completed" (although the answers may not have been received yet)</li>
