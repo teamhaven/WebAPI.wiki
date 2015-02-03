@@ -9,7 +9,7 @@ Send a status update.
 ### URL parameters
 <dl>
   <dt>id</dt>
-  <dd>The Call ID that the user is sending a status update for</dd>
+  <dd>The Call ID that the user is sending a status update for.</dd>
 </dl>
 
 ### Body
@@ -32,7 +32,7 @@ Send a status update.
     </ul>
   </dd>
   <dt>Date</dt>
-  <dd>Optional UTC date and time of the checkin.</dd>
+  <dd>Optional UTC date and time of the checkin. If omitted, then the current UTC time is used.</dd>
   <dt>LatLng</dt>
   <dd>An optional object giving the latitude and longitude of the user's current position.</dd>
   <dt>Message</dt>
