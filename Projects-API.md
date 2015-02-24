@@ -29,7 +29,7 @@ Enumerates a list of the Projects which the user has access to. Only active proj
 
   MobileGroupingAttributeID: 12,
   RetainCompletedCalls: true,
-  CheckinsEnabled: true,
+  CheckinsEnabled: true, // This is always TRUE
   DefaultCountry: 'GB',
 
   IncludedInPayroll: true
