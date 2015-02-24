@@ -91,6 +91,23 @@ Resets the Project's theme so that the Account's theme is used instead.
 
     PUT /api/projects/:id/payrates
 
+## Project Check-ins
+
+### Get Project Check-in settings
+
+    GET /api/projects/:id/checkins
+
+#### Response
+```javascript
+{
+  CheckinRadius: 50,               // User must be within this distance (in meters) to check-in
+  CheckinOutside: false,           // If TRUE, user can check-in when outside the radius
+  InaccurateCheckins: false,       // If TRUE, user can check-in if their distance from the Target
+                                   // is not accurate (Device inaccurate or Target position inaccurate)
+  UnknownLocationCheckins: false   // If TRUE, user can check-in even if their position is unknown
+}
+```
+
 ## Project Security
 
 ### Get the list of users with access
