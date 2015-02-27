@@ -45,6 +45,8 @@ Which will return XML:
     <InsertionTime>Wed, 25 Feb 2015 10:06:29 GMT</InsertionTime>
     <ExpirationTime>Wed, 04 Mar 2015 10:06:29 GMT</ExpirationTime>
     <DequeueCount>11</DequeueCount>
+    <PopReceipt>AgAAAAMAAAAAAAAARMvEjG5S0AE=</PopReceipt>
+    <TimeNextVisible>Fri, 27 Feb 2015 09:19:55 GMT</TimeNextVisible>
     <MessageText>eyJPYmplY3QiOnsiT2JqZWN0VHlwZSI6MTIsIk9iamVjdElEIjo0NzUyNjg4MX0sIlBhcmVudCI6eyJPYmplY3RUeXBlIjo5LCJPYmplY3RJRCI6MzUzM30sIlVzZXIiOnsiVXNlcklEIjo5MTYwNCwiQWNjb3VudElEIjoxfSwiRXZlbnRUeXBlIjo0LCJUaW1lc3RhbXAiOiIyMDE1LTAyLTI1VDEwOjA1OjUwLjg5KzAwOjAwIn0=</MessageText>
   </QueueMessage>
 </QueueMessagesList>
