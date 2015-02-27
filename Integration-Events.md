@@ -18,6 +18,11 @@ This will return a simple JSON object:
   {
     PrimaryUri: 'https://teamhaven.queue.core.windows.net',
     SecondaryUri: 'https://teamhaven-secondary.queue.core.windows.net'
+  },
+  QueueStorageUri:
+  {
+    PrimaryUri: 'https://teamhaven.queue.core.windows.net/events-1234',
+    SecondaryUri: 'https://teamhaven-secondary.queue.core.windows.net/events-1234'
   }
 }
 ```
@@ -25,7 +30,27 @@ This will return a simple JSON object:
 The application can continue to use the token without requesting a new one until the expiry time has passed, at which point the token will cease to operate and a new one must be obtained. It is recommended that the application renews the token at least 5 minutes before it expires avoid any access problems.
 
 ## Retrieving messages from the queue
-See the standard Microsoft Windows Azure Storage Queue documentation for full information.
+We recommend using the Microsoft .NET Azure SDK, but it is also possible to interact with the queue via Microsoft's REST API. For example, to get the next message from the queue (and format the XML output to make it readable):
+```sh
+curl 'https://teamhaven.queue.core.windows.net/events-1/messages?sv=2014-02-14&si=ThirdPartyAccess&sig=X8sxTil1WR3E%2BYTxp3blRAXK%2FoXu5eFu4jwz8a1NX%2BY%3D' | xmllint --format -
+```
+
+Which will return XML:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<QueueMessagesList>
+  <QueueMessage>
+    <MessageId>e96d3dc9-4fe5-49f6-b9ac-5feeddc17f81</MessageId>
+    <InsertionTime>Wed, 25 Feb 2015 10:06:29 GMT</InsertionTime>
+    <ExpirationTime>Wed, 04 Mar 2015 10:06:29 GMT</ExpirationTime>
+    <DequeueCount>11</DequeueCount>
+    <MessageText>eyJPYmplY3QiOnsiT2JqZWN0VHlwZSI6MTIsIk9iamVjdElEIjo0NzUyNjg4MX0sIlBhcmVudCI6eyJPYmplY3RUeXBlIjo5LCJPYmplY3RJRCI6MzUzM30sIlVzZXIiOnsiVXNlcklEIjo5MTYwNCwiQWNjb3VudElEIjoxfSwiRXZlbnRUeXBlIjo0LCJUaW1lc3RhbXAiOiIyMDE1LTAyLTI1VDEwOjA1OjUwLjg5KzAwOjAwIn0=</MessageText>
+  </QueueMessage>
+</QueueMessagesList>
+```
+
+The `MessageText` element contains a base64 encoded JSON string. Decoding it will return an IntegrationEvent instance.
 
 Once a CloudQueue instance has been created, `GetMessage` can be used to retrieve the next message from the queue. Once a message has been successfully processed, use `DeleteMessage` to remove it from the queue. 
 
