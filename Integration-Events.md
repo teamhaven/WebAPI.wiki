@@ -61,15 +61,17 @@ The contents of messages in the event queue are JSON UTF-8 strings. The JSON rep
 
 ```javascript
 {
-  Object: { ObjectType: 12, ObjectID: 12345 }, // The object that was changed
-  EventType: 4                                // What kind of change was made
-  User: { AccountID: 23, UserID: 45 },        // Who made the change
-  Timestamp: '2014-05-22T01:41:59.4187326Z'   // When the change occurred
+  Object: { ObjectType: 12, ObjectID: 1234 },  // The object that was changed
+  Parent: { ObjectType: 9, ObjectID: 5678 },   // The parent of the object that was changed
+  EventType: 4,                                // What kind of change was made
+  User: { AccountID: 23, UserID: 45 },         // Who made the change
+  Timestamp: '2014-05-22T01:41:59.4187326Z'    // When the change occurred
 }
 ```
 
 The following ObjectType values may appear:
 - `7` Object is a User *(Not currently implemented)*
+- `9` Object is a Project
 - `10` Object is a Project Target *(Not currently implemented)*
 - `12` Object is a Call
 
