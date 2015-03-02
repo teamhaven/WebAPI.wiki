@@ -29,7 +29,14 @@ Enumerates a list of the Projects which the user has access to. Only active proj
 
   MobileGroupingAttributeID: 12,
   RetainCompletedCalls: true,
-  CheckinsEnabled: true, // This is always TRUE
+
+  CheckinMode: 1,
+  AllowApproximateCheckins: true,
+  AllowUnknownCheckins: true,
+  CheckinDistanceLimit: 250,
+  EnforceAccurateDistanceLimit: true,
+  EnforceApproximateDistanceLimit: false,
+
   DefaultCountry: 'GB',
 
   IncludedInPayroll: true
@@ -64,10 +71,10 @@ Enumerates a list of the Projects which the user has access to. Only active proj
 
 ```javascript
 {
-    AccentBackgroundColor: '#0081c6',
-    AccentForegroundColor: '#ffffff',
-    AccentBorderColor: '#008186',
-    BoxBackgroundColor: '#ffffff'
+  AccentBackgroundColor: '#0081c6',
+  AccentForegroundColor: '#ffffff',
+  AccentBorderColor: '#008186',
+  BoxBackgroundColor: '#ffffff'
 }
 ```
 
@@ -90,23 +97,6 @@ Resets the Project's theme so that the Account's theme is used instead.
 ### Update project pay rates
 
     PUT /api/projects/:id/payrates
-
-## Project Check-ins
-
-### Get Project Check-in settings
-
-    GET /api/projects/:id/checkins
-
-#### Response
-```javascript
-{
-  CheckinRadius: 50,               // User must be within this distance (in meters) to check-in
-  CheckinOutside: false,           // If TRUE, user can check-in when outside the radius
-  InaccurateCheckins: false,       // If TRUE, user can check-in if their distance from the Target
-                                   // is not accurate (Device inaccurate or Target position inaccurate)
-  UnknownLocationCheckins: false   // If TRUE, user can check-in even if their position is unknown
-}
-```
 
 ## Project Security
 
