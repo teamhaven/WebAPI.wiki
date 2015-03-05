@@ -68,6 +68,8 @@ Which will return XML:
 The `MessageText` element contains a base64 encoded JSON string. Decoding it will return an IntegrationEvent instance.
 
 ### Using C\# 
+Use NuGet to install the `WindowsAzure.Storage` package.
+
 Once a CloudQueue instance has been created, `GetMessage` can be used to retrieve the next message from the queue. The message body will be an IntegrationEvent instance serialised as JSON.
 
 ## Processing messages
