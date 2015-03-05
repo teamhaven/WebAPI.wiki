@@ -101,8 +101,10 @@ In order to provide a reliable framework for ensuring messages are successfully 
 
 If however your application has successfully processed the message, it must be deleted, otherwise it will reappear and you will find your application constantly processing and reprocessing the same messages rather than handling new ones.
 
+To prevent accidental deletion of the wrong message, two pieces of information are required when deleting a message from a Windows Azure queue: the `MessageID` and a `PopReceipt`. Both of these were included as part of the information returned when the message was fetched from the queue.
+
 ### Using the Azure REST API
-_TODO_
+See the [Windows Azure Storage Queue documentation](https://msdn.microsoft.com/en-us/library/azure/dd179347.aspx).
 
 ### Using C\# 
 Once a message has been successfully processed, use `DeleteMessage` to remove it from the queue. 
