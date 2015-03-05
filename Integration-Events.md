@@ -42,7 +42,7 @@ The application can continue to use the token without requesting a new one until
 
 ## Retrieving messages from the queue
 
-### REST API
+### Using the Azure REST API
 To get the next message from the queue (and format the XML output to make it readable):
 ```sh
 curl 'https://teamhaven.queue.core.windows.net/events-1/messages?sv=2014-02-14&si=ThirdPartyAccess&sig=X8sxTil1WR3E%2BYTxp3blRAXK%2FoXu5eFu4jwz8a1NX%2BY%3D' | xmllint --format -
@@ -67,7 +67,7 @@ Which will return XML:
 
 The `MessageText` element contains a base64 encoded JSON string. Decoding it will return an IntegrationEvent instance.
 
-### C#
+### Using C\# 
 Once a CloudQueue instance has been created, `GetMessage` can be used to retrieve the next message from the queue. The message body will be an IntegrationEvent instance serialised as JSON.
 
 ## Processing messages
@@ -101,10 +101,10 @@ In order to provide a reliable framework for ensuring messages are successfully 
 
 If however your application has successfully processed the message, it must be deleted, otherwise it will reappear and you will find your application constantly processing and reprocessing the same messages rather than handling new ones.
 
-### REST API
+### Using the Azure REST API
 _TODO_
 
-### C#
+### Using C\# 
 Once a message has been successfully processed, use `DeleteMessage` to remove it from the queue. 
 
 ## Example code
