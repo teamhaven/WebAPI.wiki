@@ -87,15 +87,16 @@ The contents of messages in the queue are JSON UTF-8 strings. The JSON represent
 ```
 
 The following ObjectType values may appear:
-- `7` Object is a User *(Not currently implemented)*
+- `6` Object is a Target
+- `7` Object is a User
 - `9` Object is a Project
-- `10` Object is a Project Target *(Not currently implemented)*
+- `10` Object is a Project Target
 - `12` Object is a Call
 
 The following EventType values may appear:
-- `1` Object was created *(Not currently implemented)*
-- `2` Object was updated *(Not currently implemented)*
-- `3` Object was deleted *(Not currently implemented)*
+- `1` Object was created
+- `2` Object was updated
+- `3` Object was deleted
 - `4` Call's Answers were Created or Updated
 
 ## Deleting messages
