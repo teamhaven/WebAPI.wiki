@@ -1,11 +1,11 @@
 The Skills API gives access to the Skills functions of TeamHaven.
 
-* Get the Skill List
-* Create a new Skill
-* Update an existing Skill
-* Delete a Skill
-* Get the Skill Levels
-* Update the Skill Levels
+* [Get the Skill List](#get-the-skill-list)
+* [Create a new Skill](#create-a-new-skill)
+* [Update an existing Skill](#update-an-existing-skill)
+* [Delete a Skill](#delete-a-skill)
+* [Get the Skill Levels](#get-the-skill-levels)
+* [Update the Skill Levels](#update-the-skill-levels)
 
 ## Get the Skill List
 
