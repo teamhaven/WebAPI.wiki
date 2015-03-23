@@ -1,4 +1,4 @@
-The Skills API gives access to the Skills functions of TeamHaven.
+The Skills API gives access to the Skill Management functions of TeamHaven.
 
 * [Get the Skill List](#get-the-skill-list)
 * [Create a new Skill](#create-a-new-skill)
