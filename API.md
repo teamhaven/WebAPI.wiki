@@ -93,8 +93,6 @@ The request was correctly structured, but semantically invalid. Eg, trying to su
 ### 429 - Too Many Requests
 The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.  
 
-_Note: Request throttling has not been implemented yet._
-
 ## 5xx - Server-side error responses
 Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
 
