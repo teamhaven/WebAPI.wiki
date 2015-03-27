@@ -91,7 +91,11 @@ The resource you are trying to access has been deprecated and subsequently remov
 The request was correctly structured, but semantically invalid. Eg, trying to submit a Questionnaire with invalid Answers, or attempting to create a User without a Username. Check the response body for more information about what went wrong.
 
 ### 429 - Too Many Requests
-The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long the agent must wait before new requests will be serviced. Make no more requests from this IP address until then.  
+The user agent's IP address has made too many requests and is now being throttled. The Retry-After header will indicate how long (in seconds) the agent must wait before new requests will be serviced. Make no more requests from this IP address until then. Eg:  
+
+```c#
+if (response.StatusCode == 429) Thread.Sleep(Int32.Parse(response.Headers["Retry-After"]));
+```
 
 ## 5xx - Server-side error responses
 Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
