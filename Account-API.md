@@ -37,11 +37,11 @@ Resets the Project's theme so that the Account's theme is used instead.
 
 This information is displayed on the TeamHaven Login page when connecting to TeamHaven via a Dedicated Domain or a Custom Domain. Once logged in, it is also available via the Help menu. This is intended to help users get in touch with your company's support team.
 
-### Get Account support contact details
+### Get Account support details
 
     GET /api/account/support
 
-### Update Account support contact details
+### Update Account support details
 
     PUT /api/account/support
 
