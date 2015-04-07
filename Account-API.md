@@ -1,32 +1,49 @@
 The Account API provides access to configuration settings that affect the entire TeamHaven Account.
 
 * [Account theme](#account-theme)
-* [Account support information](#account-support-information)
+* [Account support details](#account-support-details)
 * [Account name](#account-name)
 
 ## Account theme
 
 The Account's display theme is used when displaying pages which are not Project-specific or when the selected Project does not have a display theme of it's own.
 
+### Get Account theme
+
     GET /api/account/theme
 
-Gets the Account's display theme. 
+#### Response
+
+```javascript
+{
+  AccentBackgroundColor: '#0081c6',
+  AccentForegroundColor: '#ffffff',
+  AccentBorderColor: '#008186',
+  BoxBackgroundColor: '#ffffff'
+}
+```
+
+### Update Account theme
 
     PUT /api/account/theme
 
-Updates the Account's display theme.
+### Reset Account theme
 
-## Account support information
+    DELETE /api/account/theme
 
-This information is displayed on the TeamHaven Login page when connecting to TeamHaven via a Dedicated Domain or a Custom Domain. Once logged in, it is also available via the Help menu. This information is intended to help users get in touch with your company's support team.
+Resets the Project's theme so that the Account's theme is used instead.
+
+## Account support details
+
+This information is displayed on the TeamHaven Login page when connecting to TeamHaven via a Dedicated Domain or a Custom Domain. Once logged in, it is also available via the Help menu. This is intended to help users get in touch with your company's support team.
+
+### Get Account support contact details
 
     GET /api/account/support
 
-Retrieves the Account's support information.
+### Update Account support contact details
 
     PUT /api/account/support
-
-Updates the Account's support information.
 
 ## Account settings
 
