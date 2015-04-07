@@ -1,9 +1,8 @@
 The Account API provides access to configuration settings that affect the entire TeamHaven Account.
 
-* Account Theme
-* Account Support 
-* Account Name
-* Account Settings
+* [Account theme](#account-theme)
+* [Account support information](#account-support-information)
+* [Account name](#account-name)
 
 ## Account theme
 
