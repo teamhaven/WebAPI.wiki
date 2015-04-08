@@ -47,7 +47,26 @@ This information is displayed on the TeamHaven Login page when connecting to Tea
 
 ## Account settings
 
+### Get Account settings
+
     GET /api/account/settings
+
+#### Response
+
+```javascript
+{
+  Modules:
+  {
+    Https: true,
+    DesignRoles: true,
+    WhiteLabel: true
+  },
+  DefaultCountry: 'GB',
+  CollectorsCanChangePasswords: true,
+  ClientsCanChangePasswords: true,
+  PrimaryAccountHolderUserID: 1234
+}
+```
 
 ## Account name
 
