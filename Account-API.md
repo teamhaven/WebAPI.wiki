@@ -51,5 +51,20 @@ This information is displayed on the TeamHaven Login page when connecting to Tea
 
 ## Account name
 
+### Get Account naming
+
     GET /api/account/name
 
+#### Response
+
+```javascript
+{
+  Name: 'My Company',
+  ShortName: 'mycompany',
+  CustomDomain: 'reports.mycompany.com'
+}
+```
+
+### Update Account naming
+
+    PUT /api/account/name
