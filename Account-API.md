@@ -55,12 +55,8 @@ This information is displayed on the TeamHaven Login page when connecting to Tea
 
 ```javascript
 {
-  Modules:
-  {
-    Https: true,
-    DesignRoles: true,
-    WhiteLabel: true
-  },
+  DesignRoles: true,
+  WhiteLabel: true,
   DefaultCountry: 'GB',
   CollectorsCanChangePasswords: true,
   ClientsCanChangePasswords: true,
