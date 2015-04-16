@@ -3,6 +3,7 @@ The Web API is a new REST based interface to key parts of the TeamHaven Server b
 1. [Authorization](#authorization)  
 1. [Content-Type header](#content-type-header)  
 1. [User-Agent header](#user-agent-header)  
+1. [Request throttling](#request-throttling)
 1. [Status Codes](#status-codes)  
 1. [HTTP Redirects](#http-redirects)  
 1. [API versioning](#api-versioning)  
@@ -52,7 +53,7 @@ To ensure the validity of the email address supplied in the User-Agent header, i
 
 _Note: User-Agent verification has not been implemented yet._
 
-## Request rate throttling
+## Request throttling
 In order to prevent abuse, the Web API implements rate throttling. Once your API requests have passed the throttling thresholds, further responses will receive a [429 - Too Many Requests](#429---too-many-requests) response until the end of the throttling period. Applications should inspect the `Retry-After` header and pause until this time has been reached.
 
 _Note: TeamHaven Ltd reserves the right to adjust throttling parameters whenever it deems fit without prior notification._
