@@ -52,6 +52,11 @@ To ensure the validity of the email address supplied in the User-Agent header, i
 
 _Note: User-Agent verification has not been implemented yet._
 
+## Request rate throttling
+In order to prevent abuse, the Web API implements rate throttling. Once your API requests have passed the throttling thresholds, further responses will receive a [429 - Too Many Requests](#429---too-many-requests) response until the end of the throttling period. Applications should inspect the `Retry-After` header and pause until this time has been reached.
+
+_Note: TeamHaven Ltd reserves the right to adjust throttling parameters whenever it deems fit without prior notification._
+
 # Status codes
 
 ## 2xx - Success responses
