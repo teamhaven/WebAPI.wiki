@@ -56,7 +56,7 @@ _Note: User-Agent verification has not been implemented yet._
 ## Request throttling
 In order to prevent abuse, the Web API implements rate throttling. Once your API requests have passed the throttling thresholds, further responses will receive a [429 - Too Many Requests](#429---too-many-requests) response until the end of the throttling period. Applications should inspect the `Retry-After` header and pause until this time has been reached.
 
-_Note: TeamHaven Ltd reserves the right to adjust throttling parameters whenever it deems fit without prior notification._
+_Note: TeamHaven Ltd reserves the right to adjust throttling parameters as required without notice._
 
 # Status codes
 
