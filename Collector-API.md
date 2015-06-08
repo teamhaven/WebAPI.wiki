@@ -7,6 +7,7 @@ It is still incomplete and experimental.
 1. [Settings](#settings)
 1. [Projects](#projects)
 1. [Vacancies](#vacancies)
+1. [Self Assignment](#self-assignment)
 1. [Messages](#messages)
 1. [Skills](#skills)
 
@@ -61,6 +62,38 @@ Gets information about a specific project.
 ## Vacancies
 
     GET /api/user/vacancies
+
+Gets a list of the vacancies available to the user.
+
+    PUT /api/user/vacancies/ignore/:pid
+
+Ignore all vacancies in the specified Project.
+
+    PUT /api/user/vacancies/ignore/:pid/:tid
+
+Ignore all vacancies at the specified Project Target.
+
+    PUT /api/user/vacancies/ignore/:pid/:tid/:cid
+
+Ignore a specific vacancy.
+
+    DELETE /api/user/vacancies/ignore/:pid
+
+    DELETE /api/user/vacancies/ignore/:pid/:tid
+
+    DELETE /api/user/vacancies/ignore/:pid/:tid/:cid
+
+Unignore a Project, Project Target or specific vacancy.
+
+## Self Assignment
+
+    POST /api/user/calls/:id
+
+Claim a vacant Call (assigns the User to the Call).
+
+    DELETE /api/user/calls/:id
+
+Release a previously claimed Call (unassigns the User from the Call).
 
 ## Messages
 
