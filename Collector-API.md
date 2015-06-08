@@ -3,18 +3,18 @@ to _TeamHaven Mobile_.
 
 It is still incomplete and experimental.
 
-1. Profile
-1. Settings
-1. Projects
-1. Vacancies
-1. Messages
-
+1. [Profile](#profile)
+1. [Settings](#settings)
+1. [Projects](#projects)
+1. [Vacancies](#vacancies)
+1. [Messages](#messages)
+1. [Skills](#skills)
 
 ## Profile
 
     GET /api/user
 
-Gets information about the logged in user.
+Returns the User's Profile.
 
 ### Query String Parameters
 <dl>
@@ -24,6 +24,24 @@ Gets information about the logged in user.
   </dd>
 </dl>
 
+    PUT /api/user
+
+Updates the User's Profile.
+
+    POST /api/user/password
+
+Changes the User's password.
+
+## Settings
+
+    GET /api/user/settings
+
+Gets the User's settings.
+
+    PUT /api/user/settings
+
+Updates the User's settings.
+
 ## Projects
 
     GET /api/user/projects
@@ -32,7 +50,7 @@ List all projects the user has access to
 
     GET /api/user/projects/:id
 
-Gets information about the specified project.
+Gets information about a specific project.
 
 ### URL parameters
 <dl>
@@ -53,3 +71,9 @@ Gets a list of messages from the user's Inbox, most recent first.
     POST /api/user/messages/:id
 
 Sets the user's response to a message
+
+## Skills
+
+    GET /api/user/skills
+
+Gets a list of the User's Skills.
