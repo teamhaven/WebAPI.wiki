@@ -3,19 +3,14 @@ to _TeamHaven Mobile_.
 
 It is still incomplete and experimental.
 
-<ul>
-<li>Who am I?</li>
-<li>List calls</li>
-<li>Get a specific call</li>
-<li>Edit a call</li>
-<li>Get the questionnaire for a call</li>
-<li>Get the answers for a call</li>
-<li>Update the answers for a call</li>
-<li>List projects</li>
-<li>Get information about a specific project</li>
-</ul>
+1. Profile
+1. Settings
+1. Projects
+1. Vacancies
+1. Messages
 
-## Who am I?
+
+## Profile
 
     GET /api/user
 
@@ -45,11 +40,16 @@ Gets information about the specified project.
   <dd>The Project ID to retrieve.</dd>
 </dl>
 
-### Response
-```javascript
-{
-  ProjectID: 1,            // Project ID
-  Name: "A test project",  // Project name
-  CheckinMode: 0           // Checkin Mode: 0 = Off, 1 = Required
-}
-```
+## Vacancies
+
+    GET /api/user/vacancies
+
+## Messages
+
+    GET /api/user/messages
+
+Gets a list of messages from the user's Inbox, most recent first.
+
+    POST /api/user/messages/:id
+
+Sets the user's response to a message
