@@ -63,27 +63,23 @@ Gets information about a specific project.
 
     GET /api/user/vacancies
 
-Gets a list of the vacancies available to the user.
+Gets a list of the vacancies available to the user. This includes Calls to which the user has assigned themselves to, but which have not yet been activated by the Project Manager.
 
-    PUT /api/user/vacancies/ignore/:pid
+    GET /api/user/vacancies/ignore
 
-Ignore all vacancies in the specified Project.
+Gets a list of the vacancies that the user has indicated they are not interested in.
 
-    PUT /api/user/vacancies/ignore/:pid/:tid
+    PUT /api/user/vacancies/ignore/:id
 
-Ignore all vacancies at the specified Project Target.
+Ignore a specific Vacancy. The `id` is the Vacancy's Call ID.
 
-    PUT /api/user/vacancies/ignore/:pid/:tid/:cid
+    DELETE /api/user/vacancies/ignore/:id
 
-Ignore a specific vacancy.
+Unignore a Vacancy. The `id` is the Vacancy's Call ID
 
-    DELETE /api/user/vacancies/ignore/:pid
+    DELETE /api/user/vacancies/unread/:id
 
-    DELETE /api/user/vacancies/ignore/:pid/:tid
-
-    DELETE /api/user/vacancies/ignore/:pid/:tid/:cid
-
-Unignore a Project, Project Target or specific vacancy.
+Indicate that the user has viewed a specific Vacancy.
 
 ## Self Assignment
 
