@@ -77,10 +77,6 @@ Ignore a specific Vacancy. The `id` is the Vacancy's Call ID.
 
 Unignore a Vacancy. The `id` is the Vacancy's Call ID
 
-    DELETE /api/user/vacancies/unread/:id
-
-Indicate that the user has viewed a specific Vacancy.
-
 ## Self Assignment
 
     POST /api/user/calls/:id
