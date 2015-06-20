@@ -51,6 +51,14 @@ Enumerates a list of the Projects which the user has access to. Only active proj
 
     POST /api/projects
 
+#### Archive a project
+
+    PUT /api/projects/:id/archive
+
+#### Unarchive a project
+
+    DELETE /api/projects/:id/archive
+
 #### Request
 
 ```javascript
