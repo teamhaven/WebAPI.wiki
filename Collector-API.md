@@ -93,9 +93,13 @@ Release a previously claimed Call (unassigns the User from the Call).
 
 Gets a list of messages from the user's Inbox, most recent first.
 
+    GET /api/user/messages/:id
+
+Marks the specified message as read.
+
     POST /api/user/messages/:id
 
-Sets the user's response to a message
+Sets the user's response to a message.
 
 ## Skills
 
