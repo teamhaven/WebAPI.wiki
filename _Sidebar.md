@@ -7,6 +7,7 @@
 1. [[Calls API|Calls-API]]
 1. [[Questionnaire API|Questionnaire-API]]
 1. [[Skills API|Skills-API]]
+1. [[Vacancies API|Vacancies-API]]
 1. [[Account API|Account-API]]
 
 ### Data
