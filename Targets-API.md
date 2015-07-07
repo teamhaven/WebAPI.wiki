@@ -55,11 +55,11 @@ Adds a new Target to the Project.
 
     PUT /api/projects/:p/targets/:t
 
-Updates an existing Target.
+Updates an existing Target. The changes are overlaid on top of the current record, so incremental changes can be made by just passing in the fields you want to change. To remove an Attribute, specify a empty string as the value.
 
 ## Delete an existing Target
 
-Delete's a Target.
+Deletes a Target.
 
     DELETE /api/projects/:p/targets/:t
 
