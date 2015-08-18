@@ -79,7 +79,7 @@ Unignore a Vacancy. The `id` is the Vacancy's Call ID
 
 ## Self Assignment
 
-    POST /api/user/calls/:id
+    PUT /api/user/calls/:id
 
 Claim a vacant Call (assigns the User to the Call).
 
