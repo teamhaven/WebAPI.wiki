@@ -41,8 +41,8 @@ Send a status update.
 
     GET /api/calls/:id/checkins
 
-List the checkins made against the call.
+List the checkins made against a Call.
 
     DELETE /api/calls/:id/checkins
 
-Delete all the user's checkins for the call.
+Delete all the user's checkins for a Call.
