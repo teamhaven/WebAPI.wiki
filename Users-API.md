@@ -6,6 +6,9 @@ The Users API provides access to the User Management functionality of TeamHaven.
 * [Update an existing user](#update-an-existing-user)  
 * [User search](#user-search)  
 * [Find users closest to the specified position](#find-users-closest-to-the-specified-position)  
+* [User settings)(#user-settings)
+* [User work history)(#user-work-history)
+* [User login history)(#user-login-history)
 
 ## Get an existing user
 
@@ -90,3 +93,17 @@ The search radius, specified in miles.
 
 #### incumbent
 The UserID of a User who should always be included in the list of results, even if they do not meet the search criteria.
+
+## User settings
+
+  GET /api/users/:id/settings
+
+  PUT /api/users/:id/settings
+
+## User work history
+
+  GET /api/users/:id/history
+
+## User login history
+
+  GET /api/users/:id/logins
