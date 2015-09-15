@@ -96,14 +96,22 @@ The UserID of a User who should always be included in the list of results, even 
 
 ## User settings
 
-  GET /api/users/:id/settings
+    GET /api/users/:id/settings
 
-  PUT /api/users/:id/settings
+Returns the selected User's settings
+
+    PUT /api/users/:id/settings
+
+Updates the selected User's settings
 
 ## User work history
 
-  GET /api/users/:id/history
+    GET /api/users/:id/history
+
+Returns a list of the Projects the selected User has worked on in the last 5 years.
 
 ## User login history
 
-  GET /api/users/:id/logins
+    GET /api/users/:id/logins[?take=N][&skip=N]
+
+Returns the user's login history.
