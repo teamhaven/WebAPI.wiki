@@ -6,9 +6,9 @@ The Users API provides access to the User Management functionality of TeamHaven.
 * [Update an existing user](#update-an-existing-user)  
 * [User search](#user-search)  
 * [Find users closest to the specified position](#find-users-closest-to-the-specified-position)  
-* [User settings)(#user-settings)
-* [User work history)(#user-work-history)
-* [User login history)(#user-login-history)
+* [User settings](#user-settings)
+* [User work history](#user-work-history)
+* [User login history](#user-login-history)
 
 ## Get an existing user
 
