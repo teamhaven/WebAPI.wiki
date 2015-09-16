@@ -2,6 +2,8 @@ Checkins allow a user to send status updates about a specific call to the server
 
 Checkins are intended to be delivered asynchronously, in the background rather than being batched up and sent as part of a TeamHaven Mobile synchronisation process. The intended use case is to provide close to real-time information to office staff about where reps are and which calls are underway.
 
+## Create a checkin
+
     POST /api/user/calls/:id/checkins
 
 Send a status update.
@@ -39,10 +41,12 @@ Send a status update.
   <dd>An optional message</dd>
 </dl>
 
+## List the checkins made against a Call
+
     GET /api/calls/:id/checkins
 
-List the checkins made against a Call.
+## Delete the checkins made against a Call
 
     DELETE /api/calls/:id/checkins
 
-Delete all the user's checkins for a Call.
+This will delete all the checkins that the logged in user has made against a Call. It is intended to provide a way of resetting the Call when the user mistakenly checks into the wrong one.
