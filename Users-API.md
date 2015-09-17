@@ -54,7 +54,7 @@ Only return Users whose DisplayName matches the specified value. `*` can be used
 Only return Users with the specified Role.
 
 #### UserAttribute.Name
-Only return Users whose 'Name' Attribute matches the specified value. `*` can be used as a wildcard. Eg: <code>UserAttribute.Email=richard@teamhaven.com</code>
+Only return Users whose 'Name' Attribute matches the specified value. `*` can be used as a wildcard. Eg: <code>UserAttribute.Email=*@teamhaven.com</code>
 
 #### LowestRole
 Only return Users with the specified Role or a higher one.
