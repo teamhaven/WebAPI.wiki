@@ -78,14 +78,14 @@ Resource has temporarily been moved to a different location, resubmit your reque
 ## 4xx - Client-side error responses
 
 ### 400 - Bad Request
-Something was wrong with your request. Check the ``Message`` property of the response for more information about what was wrong.
+Something was wrong with your request. Check the `Message` property of the response for more information about what was wrong.
 Make sure that your request is valid - check the headers and the content.
 
 ### 401 - Unauthorized
 The resource you are trying to access requires authorisation and you have not provided any credentials. Make sure you have provided a valid Authorization header, and that the Username, Password and Account are correct.
 
 ### 403 - Forbidden
-The credentials contained in the Authorization header do not permit access to the requested resource.
+The credentials contained in the `Authorization` header do not permit access to the requested resource.
 
 ### 404 - Not Found
 The requested resource could not be found. Make sure the URL is correct, and if it is, make sure that the ID of the resource you are trying to access is also correct. Eg:  
@@ -101,7 +101,7 @@ The resource you are trying to access has been deprecated and subsequently remov
 The request was correctly structured, but semantically invalid. Eg, trying to submit a Questionnaire with invalid Answers, or attempting to create a User without a Username. Check the response body for more information about what went wrong.
 
 ### 429 - Too Many Requests
-The user agent's IP address has made too many requests and is now being [throttled](#request-throttling). The Retry-After header will indicate how long (in seconds) the agent must wait before new requests will be serviced. Make no more requests from this IP address until then. Eg:  
+The user agent's IP address has made too many requests and is now being [throttled](#request-throttling). The `Retry-After` header will indicate how long (in seconds) the agent must wait before new requests will be serviced. Make no more requests from this IP address until then. Eg:  
 
 ```c#
 if (response.StatusCode == 429) Thread.Sleep(Int32.Parse(response.Headers["Retry-After"]));
