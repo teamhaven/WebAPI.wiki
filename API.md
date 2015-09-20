@@ -65,7 +65,7 @@ _Note: TeamHaven reserves the right to adjust throttling parameters as required 
 # Status codes
 
 ## 2xx - Success responses
-Any status code in the range 200 - 299 indicates that the request was successful. The actual status code value will vary according to the specific API being used.
+Any status code in the range `200` - `299` indicates that the request was successful. The actual status code value will vary according to the specific API being used.
 
 ## 3xx - Redirect responses
 
