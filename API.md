@@ -58,7 +58,37 @@ In order to prevent abuse, the Web API implements rate throttling. Once your API
 
 Applications **MUST** inspect the `Retry-After` header and pause until this time has been reached. Failure to do so will cause further requests to count against your API usage, causing prolonged periods of throttling.
 
-The current throttling thresholds are: 60 per minute, 600 per hour and 14,400 per day.
+We suggest logic similar to this:
+
+```c#
+/// <summary>
+/// This class wraps a System.Net.Http.HttpClient and provides a simple GetAsync
+/// method which automatically pauses when the server returns a 429 - Too Many Requests
+/// response and retries the request after the indicated Retry-After interval has passed.
+/// </summary>
+public class MyHttpClient
+{
+  HttpClient client;
+
+  public MyHttpClient(HttpClient realHttpClient)
+  {
+    this.client = realHttpClient;
+  }
+
+  public async Task<HttpResponseMessage> GetAsync(string requestUri)
+  {
+    while (true) // TODO: Waiting indefinitely is a bit naive
+    {
+      var response = await client.GetAsync(requestUri);
+      if ((int)response.StatusCode != 429) return response;
+  
+      var retryAfter = response.Headers.RetryAfter.Delta ?? TimeSpan.FromMinutes(5);
+      Console.WriteLine("Request limit exceeded, sleeping for {0:n0} minutes...", retryAfter.TotalMinutes);
+      await Task.Delay(retryAfter);
+    }
+  }
+}
+```
 
 _Note: TeamHaven reserves the right to adjust throttling parameters as required without notice._
 
