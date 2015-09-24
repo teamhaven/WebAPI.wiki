@@ -4,7 +4,7 @@ The Projects API gives access to TeamHaven's Project Management functionality.
 
     GET /api/projects
 
-Returns a [[Paged Result]] containing a list of Projects.
+Returns a [[Paged Result]] containing the list of Projects available to the User.
     
 ### Get project details & settings
 
