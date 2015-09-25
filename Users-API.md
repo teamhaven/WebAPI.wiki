@@ -38,34 +38,43 @@ Deletes a User.
 
 ## User search
 
-    GET /api/users
+    GET /api/users[?output=:output][&sort=:sort][&Take=:take][&Skip=:skip]
 
 Returns an array of Users that match the specified search criteria.
 
 ### Query String parameters
 
-#### User.Username
+There are many parameters and they fall into these categories:
+
+- Filters
+- Output properties
+- Sorting
+- Paging
+
+#### Filters
+
+##### User.Username
 Only return Users whose Username matches the specified value. `*` can be used as a wildcard.
 
-#### User.DisplayName
+##### User.DisplayName
 Only return Users whose DisplayName matches the specified value. `*` can be used as a wildcard.
 
-#### User.Role
+##### User.Role
 Only return Users with the specified Role.
 
-#### UserAttribute.Name
+##### UserAttribute.Name
 Only return Users whose 'Name' Attribute matches the specified value. `*` can be used as a wildcard. Eg: <code>UserAttribute.Email=*@teamhaven.com</code>
 
-#### LowestRole
+##### LowestRole
 Only return Users with the specified Role or a higher one.
 
-#### HighestRole
+##### HighestRole
 Only return Users with the specified Role or a lower one.
 
-#### Collector
+##### Collector
 Only return Users who can collect Calls.
 
-#### ProjectID
+##### ProjectID
 Only return Users who have been granted access to the specified Project. Collectors have access if they have been assigned to any Calls or Targets. Project Managers, Field Managers and Clients must be explicitly given access.  
 _Note: Administrators are not returned in this list, because they always have access to every project._
 
@@ -76,6 +85,13 @@ Role values are:
 `3` - Project Manager  
 `4` - Client  
 `5` - Field Manager  
+
+#### Output properties
+The `output` parameter is a comma separated list of the User properties which should be included in the results. If not specified then it defaults to `User.UserID,User.Username,User.DisplayName`.
+
+Valid property names are: `User.UserID`, `User.Username`, `User.DisplayName`, `User.Role`, `User.Rating`, `UserAttribute.<AttributeName>`.
+
+If a requested property is blank, it will not appear in the JSON response, as null values are never returned by the Web API.
 
 ## Find users closest to the specified position
 
