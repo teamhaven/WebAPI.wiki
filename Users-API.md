@@ -93,6 +93,12 @@ Valid property names are: `User.UserID`, `User.Username`, `User.DisplayName`, `U
 
 If a requested property is blank, it will not appear in the JSON response, as null values are never returned by the Web API.
 
+#### Sorting
+The `sort` parameter is a comma separated list of User properties. Sorting of each property is done in ascending order by default. Append a `-` to the end of a property name for a descending sort.
+
+#### Paging
+The search API returns a [[Paged Result]] and so accepts the standard `Skip` and `Take` parameters.
+
 ## Find users closest to the specified position
 
     GET /api/users/closest?position=:latlng&radius:r[&incumbent=:u]
