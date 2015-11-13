@@ -1,12 +1,16 @@
 The Calls API provides access to TeamHaven's Call Management functionality. To access the answers from completed calls, use the [Answers API](Answers-API).
 
+1. [Get a Call](#get-call)
+1. [Get a Call's Questionnaire](get-calls-questionnaire)
+1. [Get a Call's Questionnaire Manifest](get-calls-questionnaire-manifest)
+
 ### Get Call
 
     GET /api/calls/:id[?schema=true]
 
 Retrieves the Call with the specified Call ID. If `schema=true`, then the Call's Attribute Schema is included in the response.
 
-### Get Call's Questionnaire (Including structure)
+### Get Call's Questionnaire
 
     GET /api/calls/:id/questionnaire
 
@@ -275,7 +279,7 @@ Retrieves the Call's questionnaire. This questionnaire will be customised for th
 }
 ```
 
-### Get Call's Questionnaire (Excluding structure)
+### Get Call's Questionnaire Mannifest
 
     GET /api/calls/:id/questionnaire/manifest
 
