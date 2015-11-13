@@ -1,6 +1,7 @@
 The Calls API provides access to TeamHaven's Call Management functionality. To access the answers from completed calls, use the [Answers API](Answers-API).
 
 1. [Get a Call](#get-call)
+1. [Create a Call](#create-a-call)
 1. [Get a Call's Questionnaire](get-calls-questionnaire)
 1. [Get a Call's Questionnaire Manifest](get-calls-questionnaire-manifest)
 
@@ -9,6 +10,12 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
     GET /api/calls/:id[?schema=true]
 
 Retrieves the Call with the specified Call ID. If `schema=true`, then the Call's Attribute Schema is included in the response.
+
+### Create a Call
+
+    POST /api/projects/:pid/targets/:tid/calls
+
+Creates a new Call in the Project specified by `:pid` visiting the Target specified by `:tid`.
 
 ### Get Call's Questionnaire
 
