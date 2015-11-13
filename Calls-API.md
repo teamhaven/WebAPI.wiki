@@ -2,9 +2,9 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
 
 1. [Get a Call](#get-call)
 1. [Create a Call](#create-a-call)
-1. [Assign a Call to a User)(#assign-a-call-to-a-user)
-1. [Remove a Call assignment)(#remove-a-call-assignment)
-1. [Get the User assigned to a Call)(#get-the-user-assigned-to-a-call) 
+1. [Assign a Call to a User](#assign-a-call-to-a-user)
+1. [Remove a Call assignment](#remove-a-call-assignment)
+1. [Get the User assigned to a Call](#get-the-user-assigned-to-a-call) 
 1. [Get a Call's Questionnaire](get-calls-questionnaire)
 1. [Get a Call's Questionnaire Manifest](get-calls-questionnaire-manifest)
 
