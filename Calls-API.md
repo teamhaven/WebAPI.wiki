@@ -57,9 +57,9 @@ If the Project has a Call Schema, then a set of Call Attributes can be included:
 
     PUT /api/calls/:id
 
-Updates an existing Call.
+Updates an existing Call. This can be used to change basic information about Calls which have not yet been completed. The request payload uses the same structure as creating a Call. Not all properties must be specified, those that are omitted will be left untouched on the server.
 
-This can be used to change basic information about Calls which have not yet been completed. The request payload uses the same structure as creating a Call. Not all properties must be specified, those that are omitted will be left untouched on the server.
+_Note: It is currently possible to alter the dates and attributes of completed Calls, but this is likely to change without warning, so do not rely on it!_
 
 ### Assign a Call to a User
 
