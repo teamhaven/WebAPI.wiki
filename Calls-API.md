@@ -15,10 +15,7 @@ Retrieves the Call with the specified Call ID. If `schema=true`, then the Call's
 
     POST /api/projects/:pid/targets/:tid/calls
 
-Creates a new Call in the Project specified by `:pid` visiting the Target specified by `:tid`.
-
-#### Request
-TeamHaven supports two types of Call, normal and Fixed Appointments.
+Creates a new Call in the Project specified by `:pid` visiting the Target specified by `:tid`. TeamHaven supports two types of Call, normal and Fixed Appointments. Both types of Call can be created by varying the request's JSON payload.
 
 To create a normal Call:
 
@@ -37,8 +34,7 @@ To create a Fixed Appointment:
 }
 ```
 
-
-If the Project has a Call Schema, then a set of Call Attributes can be provided:
+If the Project has a Call Schema, then a set of Call Attributes can be included:
 
 ```javascript
 {
