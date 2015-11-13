@@ -47,6 +47,26 @@ If the Project has a Call Schema, then a set of Call Attributes can be included:
 }
 ```
 
+### Assign a Call to a User
+
+    POST /api/calls/:id/user
+
+Assigns the Call to the specified User, removing it from the previous User, if any. The request body must contain the UserID of the User to assign.
+
+_Note: Reassigning a Call to a new User will cause the Call's Planned Start to be reset so that the new User can plan it into their own work schedule. (This does not affect Fixed Appointments)._
+
+### Remove a Call assignment
+
+    DELETE /api/calls/:id/user
+
+Deletes the Call's assigned User. This may also reset the Call from Active to Being Planned. It is not possible to remove the assignment from a completed Call.
+
+### Get the User assigned to a Call
+
+    GET /api/calls/:id/user
+
+Gets the User assigned to the specified Call. If the Call is unassigned, this will return an empty JSON object (`{}`).
+
 ### Get Call's Questionnaire
 
     GET /api/calls/:id/questionnaire
