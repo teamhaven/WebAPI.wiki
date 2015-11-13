@@ -17,6 +17,40 @@ Retrieves the Call with the specified Call ID. If `schema=true`, then the Call's
 
 Creates a new Call in the Project specified by `:pid` visiting the Target specified by `:tid`.
 
+#### Request
+TeamHaven supports two types of Call, normal and Fixed Appointments.
+
+To create a normal Call:
+
+```javascript
+{
+  EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
+  LatestDate: "2015-12-19T00:00:00"    // LatestDate and will be ignored
+}
+```
+To create a Fixed Appointment:
+
+```javascript
+{
+  FixedAppointment: true,
+  PlannedStart: "2015-12-13T15:00:00"
+}
+```
+
+
+If the Project has a Call Schema, then a set of Call Attributes can be provided:
+
+```javascript
+{
+  EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
+  LatestDate: "2015-12-19T00:00:00",   // LatestDate and will be ignored
+  Attributes: {
+    AttributeName1: "Attribute Value 1",
+    AttributeName2: "Attribute Value 2"
+  }
+}
+```
+
 ### Get Call's Questionnaire
 
     GET /api/calls/:id/questionnaire
