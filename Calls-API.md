@@ -61,6 +61,8 @@ _Note: Reassigning a Call to a new User will cause the Call's Planned Start to b
 
 Deletes the Call's assigned User. This may also reset the Call from Active to Being Planned. It is not possible to remove the assignment from a completed Call.
 
+_Note: Reassigning a Call to a new User will cause the Call's Planned Start to be reset so that the new User can plan it into their own work schedule. (This does not affect Fixed Appointments)._
+
 ### Get the User assigned to a Call
 
     GET /api/calls/:id/user
