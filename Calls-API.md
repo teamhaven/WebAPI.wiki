@@ -2,6 +2,7 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
 
 1. [Get a Call](#get-call)
 1. [Create a Call](#create-a-call)
+1. [Update an existing Call](#update-an-existing-call)
 1. [Assign a Call to a User](#assign-a-call-to-a-user)
 1. [Remove a Call assignment](#remove-a-call-assignment)
 1. [Get the User assigned to a Call](#get-the-user-assigned-to-a-call) 
@@ -33,7 +34,8 @@ To create a Fixed Appointment:
 ```javascript
 {
   FixedAppointment: true,
-  PlannedStart: "2015-12-13T15:00:00"
+  PlannedStart: "2015-12-13T15:00:00",  // The date and time of the appointment
+  PlannnedDuration: 60                  // The expected duration of the appointment, in minutes (optional)
 }
 ```
 
@@ -43,12 +45,19 @@ If the Project has a Call Schema, then a set of Call Attributes can be included:
 {
   EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
   LatestDate: "2015-12-19T00:00:00",   // LatestDate and will be ignored
+  PlannedDuration: 45,                 // The expected duration of the Call, in minutes (optional)
   Attributes: {
     AttributeName1: "Attribute Value 1",
     AttributeName2: "Attribute Value 2"
   }
 }
 ```
+
+### Update an existing Call
+
+    PUT /api/calls/:id
+
+Updates an existing Call. This can be used to change basic information about Calls which have not yet been completed. The request payload uses the same structure as creating a Call. Not all properties must be specified, those that are omitted will be left untouched on the server.
 
 ### Assign a Call to a User
 
