@@ -2,7 +2,8 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
 
 1. [Get a Call](#get-call)
 1. [Create a Call](#create-a-call)
-1. [Update an existing Call](#update-an-existing-call)
+1. [Update a Call](#update-an-existing-call)
+1. [Delete a Call](#delete-a-call)
 1. [Assign a Call to a User](#assign-a-call-to-a-user)
 1. [Remove a Call assignment](#remove-a-call-assignment)
 1. [Get the User assigned to a Call](#get-the-user-assigned-to-a-call) 
@@ -60,6 +61,14 @@ If the Project has a Call Schema, then a set of Call Attributes can be included:
 Updates an existing Call. This can be used to change basic information about Calls which have not yet been completed. The request payload uses the same structure as creating a Call. Not all properties must be specified, those that are omitted will be left untouched on the server.
 
 _Note: It is currently possible to alter the dates and attributes of completed Calls, but this is likely to change without warning, so do not rely on it!_
+
+### Delete a Call
+
+    DELETE /api/calls/:id
+
+Deletes an existing Call. Calls in any status can be deleted.
+
+_Note: Completed Calls which have been deleted are still billable!_
 
 ### Assign a Call to a User
 
