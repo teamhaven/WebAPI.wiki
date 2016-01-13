@@ -9,7 +9,7 @@ Applications wanting to take advantage of the Integration Event queue will follo
 1. Obtain authorisation to access the queue.
 2. Try to fetch the next message from the queue.
 3. If there is no message, then wait a short time and go back to step 2.
-4. If there was a message then processes it.
+4. If there was a message then process it.
 5. If the processing was successful, delete the message from the queue so it is not processed again.
 6. Go back to step 2.
 
