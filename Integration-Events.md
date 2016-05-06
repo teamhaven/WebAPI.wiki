@@ -99,6 +99,8 @@ The following EventType values may appear:
 - `3` Object was deleted
 - `4` Call's Answers were Created or Updated
 
+_Note: Only ObjectType 12 and EventType 4 are currently supported._
+
 ## Deleting messages
 In order to provide a reliable framework for ensuring messages are successfully processed, when a message is retrieved from the queue it is not deleted. Instead it is hidden for a short period of time. If your application crashes while processing the message, this period of time will pass and the message will reappear in the queue, allowing you a second attempt at processing it.
 
