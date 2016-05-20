@@ -1,4 +1,4 @@
-### Get Questionnaire Design
+### Get a Questionnaire's Design
 
     GET /api/projects/:pid/questionnaires/:id
 
@@ -6,6 +6,10 @@ Retrieves the design of a specific Questionnaire.
 
 #### Response
 TODO
+
+### Update a Questionnaire's Design
+
+    PUT /api/projects/:pid/questionnaires/:id
 
 ----
 
