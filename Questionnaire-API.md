@@ -6,7 +6,7 @@ Retrieves the design of a specific Questionnaire.
 
 #### Response
 
-```json
+```javascript
 {
   "QuestionnaireID": 1,
   "ProjectID": 1,
