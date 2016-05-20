@@ -19,3 +19,5 @@ Retrieves a specific Item List.
   Version: 1        // The Item List's version number
 }
 ```
+
+_Note: This API is under development and may change without notice._
