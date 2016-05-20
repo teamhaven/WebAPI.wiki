@@ -6,7 +6,7 @@ Retrieves the design of a specific Questionnaire.
 
 #### Response
 
-```javascript
+```json
 {
   "QuestionnaireID": 1,
   "ProjectID": 1,
@@ -14,14 +14,14 @@ Retrieves the design of a specific Questionnaire.
     "CaptionID": 1,
     "DefaultCaption: "My questionnaire"
   },
-  "Forms": [ // An of all the Forms in the Questionnaire
+  "Forms": [ // An array containing all the Forms in the Questionnaire
     {
       "FormID": 1,
       "Caption": {
         "CaptionID": 2,
         "DefaultCaption": "Survey form"
       },
-      "Questions": [ // An array of all the Questions in the Form
+      "Questions": [ // An array containing all the Questions in the Form
         {
           "QuestionID": 1,
           "Caption": {
