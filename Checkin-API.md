@@ -28,13 +28,15 @@ Send a status update.
   <dd>
     Optional type of checkin being posted. If omitted, then `Status update` is assumed.
     <ul>
-      <li><code>1</code> Arrival - Marks the visit as "In progress"</li>
-      <li><code>2</code> Departure - Marks the visit as "Completed" (although the answers may not have been received yet)</li>
-      <li><code>3</code> Status update</li>
+      <li><code>1</code> Arrival - Indicates that the User has arrived at a specific location.</li>
+      <li><code>2</code> Departure - Indicates that the User has left a specific location.</li>
+      <li><code>3</code> Status update - Used to send an an arbitrary status update.</li>
+      <li><code>4</code> Left home - Indicates that the User has left home to begin their work day.</li>
+      <li><code>5</code> Returned home - Indicates that the User has returned home and finished their work day.</li>
     </ul>
   </dd>
   <dt>Date</dt>
-  <dd>Optional UTC date and time of the checkin. If omitted, then the current UTC time is used.</dd>
+  <dd>Optional UTC date and time of the checkin. If omitted, then the server's current UTC time is used.</dd>
   <dt>LatLng</dt>
   <dd>An optional object giving the latitude and longitude of the user's current position.</dd>
   <dt>Message</dt>
