@@ -6,4 +6,4 @@ _Note: This API will certainly be changing soon, so please make sure your code i
 
     GET /api/signatures/:guid
 
-Retrieve the signature as a JPEG image.
+The signature is returned as a JPEG image.
