@@ -14,6 +14,7 @@
 ### Data
 1. [[Answers API|Answers-API]]
 1. [[Pictures API|Pictures-API]]
+1. [[Signatures API|Signatures-API]]
 
 ### TeamHaven Mobile
 1. [[Collector API|Collector-API]]
