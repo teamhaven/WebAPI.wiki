@@ -4,6 +4,12 @@ The Upload API allows TeamHaven Mobile clients to upload Pictures to the server.
 
 Upload a file to the server.
 
+#### Request
+
+The request must be `multipart/form-data` and the file being uploaded must be the first (and only) part.
+
+_Note: Requests can not exceed 64Mb. Maximum acceptable file sizes will be smaller than this as file sizes tend to increase when encoded for HTML upload._
+
 #### Response
 
 The response body will be a string containing a Guid.
