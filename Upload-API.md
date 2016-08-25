@@ -1,6 +1,4 @@
-The Upload API provides an interface that allows TeamHaven Mobile clients to upload Pictures to the server. When a Picture is uploaded the server responds with a `Guid` which can be used as the Answer to a Picture Question.
-
-_Note: Uploaded files are purged from the server after 14 days._
+The Upload API allows TeamHaven Mobile clients to upload Pictures to the server. When a Picture is uploaded the server responds with a `Guid` which can be used as the Answer to a Picture Question.
 
     POST /api/uploads
 
@@ -8,7 +6,12 @@ Upload a file to the server.
 
 #### Response
 
-The response will be a string containing a Guid.
+The response body will be a string containing a Guid.
+
+```json
+"1baba0de-e668-424a-abb4-2fcd10442bde"
+```
+_Note: Uploaded files are purged from the server after 14 days._
 
 
     HEAD /api/uploads/:guid
