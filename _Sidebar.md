@@ -19,6 +19,7 @@
 ### TeamHaven Mobile
 1. [[Collector API|Collector-API]]
 1. [[Checkin API|Checkin-API]]
+1. [[Upload API|Upload-API]]
 
 ### Utility
 1. [[Logging API|Log-API]]
