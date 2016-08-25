@@ -8,7 +8,7 @@ Upload a file to the server.
 
 The request must be `multipart/form-data` and the file being uploaded must be the first (and only) part.
 
-_Note: Requests can not exceed 64Mb. The maximum acceptable file size will be smaller than this as file sizes tend to increase when encoded for HTML upload._
+_Note: Requests can not exceed 64Mb. The maximum acceptable file size will be smaller than this as file size tends to increase when encoded for HTML upload._
 
 #### Response
 
