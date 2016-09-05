@@ -4,20 +4,15 @@ Checkins are intended to be delivered asynchronously, in the background rather t
 
 ## Create a checkin
 
-    POST /api/user/calls/:id/checkins
+    POST /api/user/checkins
 
 Send a status update.
-
-### URL parameters
-<dl>
-  <dt>id</dt>
-  <dd>The Call ID that the user is sending a status update for.</dd>
-</dl>
 
 ### Body
 ```javascript
 {
   Type: 1,
+  CallID: 5623,
   Date: '2013-02-01T14:49:40.223',
   LatLng: { Lat: 52.5, Lng: 0.2 },
   Message: 'Arrived at store'
@@ -35,6 +30,8 @@ Send a status update.
       <li><code>5</code> Returned home - Indicates that the User has returned home and finished their work day.</li>
     </ul>
   </dd>
+  <dt>CallID</dt>
+  <dd>Optional Call ID used to indicate which Call the has checked into. Not required for <code>Left Home</code> or <code>Returned Home</code>.</dd>
   <dt>Date</dt>
   <dd>Optional UTC date and time of the checkin. If omitted, then the server's current UTC time is used.</dd>
   <dt>LatLng</dt>
