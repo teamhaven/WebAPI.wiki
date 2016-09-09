@@ -450,9 +450,15 @@ Retrieves the design of a specific Questionnaire.
 
     PUT /api/projects/:pid/questionnaires/:id
 
-----
+#### Response
+The response body is the JSON representation of the updated Questionnaire. This will differ from what was sent in the following ways:
 
-_Note: The Questionnaire API is not yet available, but some other portions of the Web API do return Questionnaire-related information. This page currently just documents that information._
+1. FormIDs, QuestionIDs, ChoiceIDs and ItemIDs will be assigned to those elements that didn't already have them.
+2. If a significant change was made to the design of the Questionnaire, then the QuestionnaireID and Version number will be updated.
+
+_Note: If the QuestionnaireID has changed, then make sure you use this new value in future API calls._
+
+----
 
 ### Form types
 * `1` - Survey Form
