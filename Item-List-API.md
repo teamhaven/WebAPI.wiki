@@ -85,7 +85,7 @@ Creates an entirely new Item List.
 
 Creates a new version of an existing Item List, optionally copying the contents.
 
-Note: If the current version of the Project's Questionnaire references the original Item List, then it will be automatically updated to reference the new version of the Item List, potentially creating a new version of the Questionnaire if the current version has already been activated.
+_Note: If the current version of the Project's Questionnaire references the original Item List, then it will be automatically updated to reference the new version of the Item List, potentially creating a new version of the Questionnaire if the current version has already been activated._
 
 #### Request parameters
 
