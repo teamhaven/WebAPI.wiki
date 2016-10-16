@@ -95,7 +95,14 @@ Creates a new version of an existing Item List, optionally copying the contents.
 
     GET /api/projects/:pid/itemlists/:lid/items
 
-TODO
+#### Request parameters
+
+- `Item.Name` - A wildcarded string that the Item's name must match.
+- `ItemAttribute.AttributeName` - A wildcarded string that the Item's `AttributeName` attribute must match.
+
+Eg:
+
+    GET /api/projects/1/itemlists/2/items?ItemAttribute.Manufacturer=Acme
 
 ### Get an Item
 
