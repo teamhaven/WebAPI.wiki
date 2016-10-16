@@ -21,6 +21,9 @@ Eg:
   More: true
 }
 ```
+
+> Hint: You should not assume that the API will return pages of the size you specify using the `take` parameter, as the API will enforce varying limits on page size as we tune performance.
+
 To move to the next page of data, increment `Skip` by `Items.length`. Eg:
 
 ```javascript
