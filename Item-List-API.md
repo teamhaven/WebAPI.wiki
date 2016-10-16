@@ -134,7 +134,7 @@ Adds an Item to an Item List.
 }
 ```
 
-_Note 1: It is not possible to modify the contents of active Item Lists._
+_Note 1: It is not possible to modify the contents of active Item Lists._  
 _Note 2: TeamHaven assumes that Items only belong in one chain of Item Lists (eg, all versions). Care should be taken to ensure that you don't add an existing Item to different Item Lists._
 
 ### Delete an Item
