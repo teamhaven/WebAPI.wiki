@@ -96,7 +96,7 @@ _Note: If the current version of the Project's Questionnaire references the orig
 
 ### Search for Items
 
-    GET /api/projects/:pid/itemlists/:lid/items
+    GET /api/projects/:pid/itemlists/:lid/items?[output=:output]&[sort=:sort]
 
 Searches for Items matching the specified criteria and returns a [Paged Result](Paged Result).
 
@@ -104,10 +104,17 @@ Searches for Items matching the specified criteria and returns a [Paged Result](
 
 - `Item.Name` - A wildcarded string that the Item's name must match.
 - `ItemAttribute.AttributeName` - A wildcarded string that the Item's `AttributeName` attribute must match.
+- `output` - A comma separated list of Item fields to include in the output. By default just `Item.ItemID` is included.
+- `sort` - A comma separated list of Item fields to sort by. Fields are sorted in ascending order unless a `-` is appended to the field name.
 
 Eg:
 
-    GET /api/projects/1/itemlists/2/items?ItemAttribute.Manufacturer=Acme
+    GET /api/projects/1/itemlists/2/items?ItemAttribute.Manufacturer=Acme&output=Item.ItemID,Item.Name&sort=Item.Name-
+
+#### Item field names
+- `Item.ItemID` - The Item's ID.
+- `Item.Name` - The Item's name.
+- `ItemAttribute.AttributeName` - The Item's `AttributeName` attribute.
 
 ### Get an Item
 
@@ -127,7 +134,7 @@ Adds an Item to an Item List.
 ```javascript
 {
   ItemID: null,            // If null then a new Item will be created. Otherwise this existing Item will be added
-  Caption: "My new item",  // The Item's Caption, or null if adding an existing Item
+  Name: "My new item",     // The Item's name, or null if adding an existing Item
   Attributes:              // The Item's Attributes, or null if adding an existing Item
   {
     "Manufacturer": "Acme"
