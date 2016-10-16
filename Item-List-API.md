@@ -1,10 +1,27 @@
+_Note: This API is under development and may change without notice._
+
+#### Managing Item Lists
+1. [List all Item Lists](#list-the-item-lists-in-a-project)
+1. [Get an Item List](#get-an-item-list)
+1. [Update an Item List](#update-an-existing-item-list)
+1. [Delete an Item List](#delete-an-existing-item-list)
+1. [Create a new Item List](#create-a-new-item-list)
+1. [Create a new version of an existing Item List](#create-a-new-version-of-an-existing-item-list)
+
+#### Managing Item List contents
+1. [Search for Items](#search-for-items)
+1. [Get an Item](#get-an-item)
+1. [Update an Item](#update-an-item)
+1. [Create an Item](#create-an-item)
+1. [Delete an Item](#delete-an-item)
+
 ### List the Item Lists in a Project
 
     GET /api/projects/:pid/itemlists
 
 Returns an array of all the Item Lists in the specified Project. Only the latest version of each Item List is returned.
 
-### Get Item List
+### Get an Item List
 
     GET /api/projects/:pid/itemlists/:id
 
@@ -12,7 +29,7 @@ Retrieves a specific Item List.
 
 #### Response
 
-```c#
+```javascript
 {
   ItemListID: 1,    // The Item List's unique ID
   Name: 'My list',  // The Item List's name
@@ -20,4 +37,85 @@ Retrieves a specific Item List.
 }
 ```
 
-_Note: This API is under development and may change without notice._
+### Update an existing Item List
+
+    PUT /api/projects/:pid/itemlists/:id
+
+Updates the properties of an existing Item List
+
+#### Request body
+
+```javascript
+{
+  Name: 'My list',         // The name of the Item List
+  VariesByAttributeID: 99  // The Target AttributeID that defines the categories that this Item List varies by
+}
+```
+
+_Note: Once an Item List has been defined as variable and activated for the first time, it is not possible to switch it
+between normal and variable by changing the VariesByAttributeID._
+
+### Delete an existing Item List
+
+    DELETE /api/projects/:pid/itemlists/:id
+
+Deletes the specified Item List.
+
+_Note: It is not possible to delete active Item Lists._
+
+### Create a new Item List
+
+    POST /api/projects/:pid/itemlists
+
+Creates an entirely new Item List.
+
+#### Request body
+
+```javascript
+{
+  Name: 'My item list',     // The name of the Item List
+  VariesByAttributeID: null // The Target Attribute ID that this Item List will vary by, or null otherwise
+}
+```
+
+### Create a new version of an existing Item List
+
+    POST /api/projects/:pid/itemlists/:id?[empty=true]
+
+Creates a new version of an existing Item List, optionally copying the contents.
+
+#### Request parameters
+
+`empty` - If `true` then the new version will be created empty. If `false` then the contents of the original Item List will be copied into the new version.
+
+## Managing Item List contents
+
+### Search for Items
+
+    GET /api/projects/:pid/itemlists/:lid/items
+
+TODO
+
+### Get an Item
+
+    GET /api/projects/:pid/itemlists/:lid/items/:id
+
+### Update an Item
+
+    PUT /api/projects/:pid/itemlists/:lid/items/:id
+
+### Create an Item
+
+    POST /api/projects/:pid/itemlists/:lid/items
+
+TODO
+
+_Note: It is not possible to modify the contents of active Item Lists._
+
+### Delete an Item
+
+    DELETE /api/projects/:pid/itemlists/:lid/items/:id
+
+Deletes an Item from an Item List.
+
+_Note: It is not possible to modify the contents of active Item Lists._
