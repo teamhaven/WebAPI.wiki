@@ -9,7 +9,7 @@ _Note: This API is under development and may change without notice._
 1. [Create a new version of an existing Item List](#create-a-new-version-of-an-existing-item-list)
 
 #### Managing Item List contents
-1. [Search for Items](#search-for-items)
+1. [Search for Items within an Item List](#search-for-items-within-an-item-list)
 1. [Get an Item](#get-an-item)
 1. [Update an Item](#update-an-item)
 1. [Create an Item](#create-an-item)
@@ -94,7 +94,7 @@ _Note: If the current version of the Project's Questionnaire references the orig
 
 ## Managing Item List contents
 
-### Search for Items
+### Search for Items within an Item List
 
     GET /api/projects/:pid/itemlists/:lid/items?[output=:output]&[sort=:sort]
 
