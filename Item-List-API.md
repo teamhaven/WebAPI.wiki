@@ -120,9 +120,22 @@ Eg:
 
     POST /api/projects/:pid/itemlists/:lid/items
 
-TODO
+Adds an Item to an Item List.
 
-_Note: It is not possible to modify the contents of active Item Lists._
+#### Request body
+```javascript
+{
+  ItemID: null,            // If null then a new Item will be created. Otherwise this existing Item will be added
+  Caption: "My new item",  // The Item's Caption, or null if adding an existing Item
+  Attributes:              // The Item's Attributes, or null if adding an existing Item
+  {
+    "Manufacturer": "Acme"
+  }
+}
+```
+
+_Note 1: It is not possible to modify the contents of active Item Lists._
+_Note 2: TeamHaven assumes that Items only belong in one chain of Item Lists (eg, all versions). Care should be taken to ensure that you don't add an existing Item to different Item Lists._
 
 ### Delete an Item
 
