@@ -24,5 +24,5 @@ Eg:
 To move to the next page of data, increment `Skip` by `Items.length`. Eg:
 
 ```javascript
-Skip+=repsonse.Items.length;
+Skip += repsonse.Items.length;
 ```
