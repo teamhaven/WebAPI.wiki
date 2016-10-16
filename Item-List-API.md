@@ -31,10 +31,11 @@ Retrieves a specific Item List.
 
 ```javascript
 {
-  ItemListID: 1,    // The Item List's unique ID
+  ItemListID: 12,   // The Item List's unique ID
   Name: 'My list',  // The Item List's name
-  Version: 1,       // The Item List's version number,
-  Status: 3         // The Item List's status (1 = Draft, 3 = Active)
+  Version: 3,       // The Item List's version number,
+  Status: 3,        // The Item List's status (1 = Draft, 3 = Active)
+  RootItemListID: 1 // The ID of version 1 of this Item List
 }
 ```
 
