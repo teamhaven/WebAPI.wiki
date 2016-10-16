@@ -95,6 +95,8 @@ Creates a new version of an existing Item List, optionally copying the contents.
 
     GET /api/projects/:pid/itemlists/:lid/items
 
+Searches for Items matching the specified criteria and returns a [Paged Result](Paged Result).
+
 #### Request parameters
 
 - `Item.Name` - A wildcarded string that the Item's name must match.
