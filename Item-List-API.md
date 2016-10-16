@@ -33,7 +33,8 @@ Retrieves a specific Item List.
 {
   ItemListID: 1,    // The Item List's unique ID
   Name: 'My list',  // The Item List's name
-  Version: 1        // The Item List's version number
+  Version: 1,       // The Item List's version number,
+  Status: 3         // The Item List's status (1 = Draft, 3 = Active)
 }
 ```
 
