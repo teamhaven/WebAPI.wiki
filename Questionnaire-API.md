@@ -1,3 +1,6 @@
+1. [Get a Questionnaire's Design](#get-a-questionnaires-design)
+1. [Update a Questionnaire's Design](#update-a-questionnaires-design)
+
 ### Get a Questionnaire's Design
 
     GET /api/projects/:pid/questionnaires/:id
