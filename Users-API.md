@@ -28,6 +28,21 @@ Updates the specified User. The updated version of the User is returned in the r
 
 Creates a new User. The newly created User is returned in the response body.
 
+### Request body
+
+```javascript
+{
+  "Username": "myusername",
+  "DisplayName": "My Name",
+  "Password": "secret",
+  "Attributes":
+  {
+    "FirstName": "My",
+    "LastName": "Name",
+    "Email": "me@company.com"
+  }
+}
+```
 _Note: Currently only Collectors can be created using this method._
 
 ## Delete an existing user
