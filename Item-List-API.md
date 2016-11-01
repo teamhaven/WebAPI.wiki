@@ -8,7 +8,7 @@ _Note: This API is under development and may change without notice._
 1. [Create a new Item List](#create-a-new-item-list)
 1. [Create a new version of an existing Item List](#create-a-new-version-of-an-existing-item-list)
 
-#### Managing Item List contents
+#### Item List contents
 1. [Search for Items within an Item List](#search-for-items-within-an-item-list)
 1. [Get an Item](#get-an-item)
 1. [Update an Item](#update-an-item)
