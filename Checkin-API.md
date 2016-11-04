@@ -31,7 +31,7 @@ Send a status update.
     </ul>
   </dd>
   <dt>CallID</dt>
-  <dd>Optional Call ID used to indicate which Call the has checked into. Not required for <code>Left Home</code> or <code>Returned Home</code>.</dd>
+  <dd>Optional Call ID used to indicate which Call the has checked into. Not required for <code>Left home</code>, <code>Returned home</code> or <code>Status update</code>.</dd>
   <dt>Date</dt>
   <dd>Optional UTC date and time of the checkin. If omitted, then the server's current UTC time is used.</dd>
   <dt>LatLng</dt>
