@@ -54,6 +54,16 @@ If the Project has a Call Schema, then a set of Call Attributes can be included:
 }
 ```
 
+By default, new Calls will use the Project's latest active Questionnaire, but you can also assign it a specific Questionnaire using the `QuestionnaireID` property
+
+```javascript
+{
+  QuestionnaireID: 42, // The Questionnaire must belong to the Project you are creating the Call in
+  EarliestDate: "2015-12-13T00:00:00",
+  LatestDate: "2015-12-19T00:00:00"
+}
+```
+
 ### Update an existing Call
 
     PUT /api/calls/:id
