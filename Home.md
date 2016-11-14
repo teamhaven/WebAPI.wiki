@@ -42,3 +42,13 @@ If you are getting a 403 response, then:
 2. If possible, perform the operation that you are trying to do via the Web API. Eg: If you are attempting to create a new Target, then open the Project, go into the Target Manager and try to add a new Target.
 
 3. Are you certain you are using the correct IDs?
+
+4. Have you filled out the necessary IDs in the request body as well as in the URL?
+
+#### 404 responses
+The API will return a 404 response if either
+
+a) You are correctly authorised, but the ID you are attempting to access really doesn't exist, or  
+b) You are attempting to access an ID that doesn't belong to your TeamHaven Account.  
+
+In either case, it is normally using incorrect IDs (Project IDs, Target IDs, User IDs) that are to blame.
