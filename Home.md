@@ -2,7 +2,43 @@ The TeamHaven Web API provides an HTTP & JSON based interface to core TeamHaven 
 
 **Please "watch" this repository if you are using the Web API so we can keep you informed of changes.**
 
-_Help us to help you! If you have questions about how to use the Web API, please send them to [support@teamhaven.com](mailto:support@teamhaven.com?subject=WebAPI question) so that they can be directed to the right people._
-
-## API overview
+## Getting started
 The [[API overview|API]] is essential reading to understand the basic principals of how to use the API.
+
+## Help & support
+Help us to help you: If you have questions about how to use the Web API, please send them to [support@teamhaven.com](mailto:support@teamhaven.com?subject=WebAPI question) so that they can be directed to the right people.
+
+Please include the following information:
+
+1. The HTTP method and full URL you are trying to access, eg:
+
+  `PUT /api/projects/23/targets/2341`
+
+2. The Authorization header you are using, eg:
+
+  `Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy`
+
+3. The request body you are sending, eg:
+
+```javascript
+{
+  "Name": "My target name",
+  "Attributes":
+  {
+    "StoreGroup": "Asda"
+  }
+}
+```
+
+### Things to try
+
+#### 403 responses
+If you are getting a 403 response, then:
+
+1. Validate that your login credentials work by logging into the TeamHaven website with them.
+
+1. Validate that your Authorization header is correct by calling using them to do `GET /api/user`, which will return your user information (if the header is correct).
+
+2. If possible, perform the operation that you are trying to do via the Web API. Eg: If you are attempting to create a new Target, then open the Project, go into the Target Manager and try to add a new Target.
+
+3. Are you certain you are using the correct IDs?
