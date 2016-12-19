@@ -474,7 +474,7 @@ _Note: If the QuestionnaireID has changed, then make sure you use this new value
 * `4` - Multiple Choice
 * `5` - Date & Time
 * `6` - Yes / No
-* `7` - ID
+* `7` - ID (_Note: Not intended for public use_)
 * `8` - Date
 * `9` - Time
 * `10` - Picture
