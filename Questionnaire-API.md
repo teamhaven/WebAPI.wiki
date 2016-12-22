@@ -17,6 +17,8 @@ The response body is the JSON representation of the [Questionnaire Design](Quest
 
     PUT /api/projects/:pid/questionnaires/:id
 
+Updates the design of a Questionnaire, automatically creating a new version if the updates are significant.
+
 #### Response
 The response body is the JSON representation of the updated [Questionnaire Design](Questionnaire-Design).
 
