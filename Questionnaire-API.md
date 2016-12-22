@@ -9,6 +9,9 @@
 
 Retrieves the [Questionnaire Design](Questionnaire-Design) of a specific Questionnaire.
 
+#### Request
+The request body should be the JSON representation of the updated [Questionnaire Design](Questionnaire-Design).
+
 #### Response
 The response body is the JSON representation of the [Questionnaire Design](Questionnaire-Design).
 
