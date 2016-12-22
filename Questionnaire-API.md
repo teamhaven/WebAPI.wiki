@@ -9,9 +9,6 @@
 
 Retrieves the [Questionnaire Design](Questionnaire-Design) of a specific Questionnaire.
 
-#### Request
-The request body should be the JSON representation of the updated [Questionnaire Design](Questionnaire-Design).
-
 #### Response
 The response body is the JSON representation of the [Questionnaire Design](Questionnaire-Design).
 
@@ -21,6 +18,9 @@ The response body is the JSON representation of the [Questionnaire Design](Quest
     PUT /api/projects/:pid/questionnaires/:id
 
 Updates the design of a Questionnaire, automatically creating a new version if the updates are significant.
+
+#### Request
+The request body should be the JSON representation of the updated [Questionnaire Design](Questionnaire-Design).
 
 #### Response
 The response body is the JSON representation of the updated [Questionnaire Design](Questionnaire-Design).
