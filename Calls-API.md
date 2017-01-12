@@ -16,6 +16,25 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
 
 Retrieves the Call with the specified Call ID. If `schema=true`, then the Call's Attribute Schema is included in the response.
 
+#### Response body
+
+```javascript
+{
+  "CallID": 1,
+  "ProjectID": 1,
+  "TargetID": 1,
+  "UserID": 3,
+  "QuestionnaireID": 1,
+  "EarliestDate": "2016-11-16T00:00:00",
+  "LatestDate": "2016-11-22T00:00:00",
+  "Status": 3,
+  "ActualStart": "2016-11-16T09:00:00",
+  "Attributes": {
+    "Wave": "Wave 01"
+  }
+}
+```
+
 ### Create a Call
 
     POST /api/projects/:pid/targets/:tid/calls
