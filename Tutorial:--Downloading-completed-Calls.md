@@ -34,30 +34,35 @@ Access to the Integration Event queue requires an authorisation token, which can
 
 Typically some or all of the following APIs will be used:
 
-#### /api/calls/:id - Get a Call
+`/api/calls/:id` - Get a Call
 
 This will allow you to download basic information about the Call, including the User ID assigned to it and the Target ID it's visiting.
 
-#### /api/calls/:id/answers - Get a Call's Answers
+`/api/calls/:id/answers` - Get a Call's Answers
 
 This allows you to download the Answers to the Call.
 
-#### /api/calls/:id/questionnaire/manifest - Get a Call's Questionnaire Manifest
+`/api/calls/:id/questionnaire/manifest` - Get a Call's Questionnaire Manifest
 
 This allows you to download the Call's Questionnaire Manifest which can be used determining the Captions that relate to the FormIDs, QuestionIDs, ChoiceIDs and ItemIDs used in the Call's Questionnaire.
 
-#### /api/pictures/:guid - Get a Picture
+`/api/pictures/:guid` - Get a Picture
 
 This allows you to download the JPEG representation of the answers to a Picture Question.
 
-#### /api/signatures/:guid - Get a Signature
+`/api/signatures/:guid` - Get a Signature
 
 This allows you to download the JPEG representation of the answers to a Signature Question.
 
-#### /api/users/:id - Get a User
+`/api/users/:id` - Get a User
 
 This allows you to download information about a User.
 
-#### /api/projects/:pid/targets/:id - Get a Target
+`/api/projects/:pid/targets/:id` - Get a Target
 
 This allows you to download information about a Target
+
+
+### Storing the downloaded information
+
+We can't really tell you how to store the information as so much depends what you are trying to achieve - sorry!
