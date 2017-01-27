@@ -15,6 +15,10 @@ _Note: This API is under development and may change without notice._
 1. [Create an Item](#create-an-item)
 1. [Delete an Item](#delete-an-item)
 
+#### Category Management
+1. [Get an Item for a specific Category](#get-an-item-for-a-specific-category)
+1. [Update an Item for a specific Category](#update-an-item-for-a-specific-category)
+
 ### List the Item Lists in a Project
 
     GET /api/projects/:pid/itemlists
@@ -152,3 +156,52 @@ _Note 2: TeamHaven assumes that Items only belong in one chain of Item Lists (eg
 Deletes an Item from an Item List.
 
 _Note: It is not possible to modify the contents of active Item Lists._
+
+## Category Management
+
+The category-specific properties for Items in an Item List can be retrieved and modified using these APIs.
+
+### Get an Item for a specific Category
+
+    GET /api/projects/:pid/itemlists/:lid/categories/:cat/items/:id
+
+Retrieves the specified Item from the Item list and populates it's Variable Attributes with Category information for the specified category. The response will also include normal Attribute Values.
+
+#### Request parameters
+
+`pid` - The Project ID of the Project that contains the Item List.  
+`lid` - The Item List ID of the Item List that contains the Item.  
+`cat` - The Category to use when determining the Variable Attribute Values (not case-sensitive).  
+`id` - The Item ID of the Item to retrieve.  
+
+Eg: `GET /api/projects/1/itemlists/2/categories/pc world/items/3`
+
+#### Response body
+```javascript
+{
+  ItemID: 1,
+  Name: "My product",
+  Attributes:
+  {
+    Manufacturer: "Acme",
+    Present: "Yes"
+  }
+}
+```
+
+### Update an Item for a specific Category
+
+    PUT /api/projects/:pid/itemlists/:lid/categories/:cat/items/:id
+
+Updates the Category information for the specified Item.
+
+_Note: Only Category information is updated, to change other properties or attributes of an Item, use the Update Item API._
+
+#### Request parameters
+_Parameters are the same as for retrieving an Item's Category information._
+
+#### Request body
+_Body is the same as that returned when retrieving an Item's Category information._
+
+#### Response body
+The updated Item will be returned in the response body.
