@@ -8,10 +8,6 @@ _Note: This API will certainly be changing soon, so please make sure your code i
 
 This retrieves the raw bytes that make up the picture.
 
-### Update a Picture
-
-    PUT /api/account/:accountid/pictures/:guid
-
 ### Rotate a Picture
 
     POST /api/account/:accountid/pictures/:guid/rotate
