@@ -31,11 +31,11 @@ Returns a [[Paged Result]] containing the list of Projects available to the User
   RetainCompletedCalls: true,
 
   CheckinMode: 1,
-  AllowApproximateCheckins: true,
-  AllowUnknownCheckins: true,
-  CheckinDistanceLimit: 250,
-  EnforceAccurateDistanceLimit: true,
-  EnforceApproximateDistanceLimit: false,
+  AllowApproximateCheckins: true, // Can the user check-in if their location is only approximate?
+  AllowUnknownCheckins: true,     // Can the user check-in if their location is not known?
+  CheckinDistanceLimit: 250,      // How far away can the user be from the store to check-in?
+  EnforceAccurateDistanceLimit: true,      // Prevent users too far away from checking in if their distance is accurate
+  EnforceApproximateDistanceLimit: false,  // Prevent users too far away from checking in if their distance is approximate
 
   DefaultCountry: 'GB',
 
