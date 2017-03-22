@@ -70,6 +70,8 @@ Gets a list of the Calls assigned to the User.
 
 Creates a new Call assigned to the User.
 
+#### Request body
+
 ```javascript
 {
   EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
