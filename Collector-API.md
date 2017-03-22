@@ -6,6 +6,7 @@ _Note: It is still incomplete and experimental._
 1. [Profile](#profile)
 1. [Settings](#settings)
 1. [Projects](#projects)
+1. [Calls](#calls)
 1. [Vacancies](#vacancies)
 1. [Self Assignment](#self-assignment)
 1. [Messages](#messages)
@@ -58,6 +59,12 @@ Gets information about a specific project.
   <dt>id</dt>
   <dd>The Project ID to retrieve.</dd>
 </dl>
+
+## Calls
+
+    GET /api/calls
+
+Gets a list of the Calls assigned to the User.
 
 ## Vacancies
 
