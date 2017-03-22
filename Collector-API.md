@@ -1,7 +1,7 @@
 The Collector API aims to provide a full set of services required by an online service providing capabilities similar
 to _TeamHaven Mobile_.
 
-It is still incomplete and experimental.
+_Note: It is still incomplete and experimental._
 
 1. [Profile](#profile)
 1. [Settings](#settings)
