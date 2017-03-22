@@ -105,11 +105,11 @@ Unignore a Vacancy. The `id` is the Vacancy's Call ID
 
 ## Self Assignment
 
-    PUT /api/user/calls/:id
+    PUT /api/user/calls/:id/claim
 
 Claim a vacant Call (assigns the User to the Call).
 
-    DELETE /api/user/calls/:id
+    DELETE /api/user/calls/:id/claim
 
 Release a previously claimed Call (unassigns the User from the Call).
 
