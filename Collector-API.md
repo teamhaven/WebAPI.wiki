@@ -62,11 +62,11 @@ Gets information about a specific project.
 
 ## Calls
 
-    GET /api/calls
+    GET /api/user/calls
 
 Gets a list of the Calls assigned to the User.
 
-    POST /api/calls
+    POST /api/user/projects/:pid/targets/:tid/calls
 
 Creates a new Call assigned to the User.
 
@@ -74,6 +74,8 @@ Creates a new Call assigned to the User.
 
 ```javascript
 {
+  ProjectID: 2342,                     // The Project
+  TargetID: 35423,
   EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
   LatestDate: "2015-12-19T00:00:00",   // LatestDate and will be ignored,
   PlannedStart: "2015-12-14T14:00:00", // The date & time the Collector expects to start the Call
