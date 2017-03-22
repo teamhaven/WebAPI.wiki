@@ -93,6 +93,9 @@ The number of results to skip before this page of results are returned. The defa
 #### take
 The maximum number of results to return. The default is 50, the maximum is 500. If there are more results available, then the `More` flag will be set to `true` in the JSON response. 
 
+#### output
+A comma separated list of the fields to include in the search results. If not specified then a basic set of properties and all of the Attributes are included.
+
 #### sort
 The name of a field to sort the results by. The default is `Target.Name`, but can be the name of any of the searchable properties (`Target.Name`, `Target.Details`, `Target.TargetID`, `ProjectTargetAttribute.Name`).
 
