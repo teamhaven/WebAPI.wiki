@@ -66,6 +66,23 @@ Gets information about a specific project.
 
 Gets a list of the Calls assigned to the User.
 
+    POST /api/calls
+
+Creates a new Call assigned to the User.
+
+```javascript
+{
+  EarliestDate: "2015-12-13T00:00:00", // Times have no meaning for EarliestDate or
+  LatestDate: "2015-12-19T00:00:00",   // LatestDate and will be ignored,
+  PlannedStart: "2015-12-14T14:00:00", // The date & time the Collector expects to start the Call
+  PlannedDuration: 45,                 // The expected duration of the Call, in minutes (optional)
+  Attributes: {
+    AttributeName1: "Attribute Value 1",
+    AttributeName2: "Attribute Value 2"
+  }
+}
+```
+
 ## Vacancies
 
     GET /api/user/vacancies
