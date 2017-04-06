@@ -1,17 +1,23 @@
 The Pictures API allows Pictures stored in TeamHaven to be retrieved and modified.
 
-_Note: This API will certainly be changing soon, so please make sure your code is able to identify failed requests and ensure that it takes appropriate action if a failure is encountered._
-
 ### Get a Picture
 
     GET /api/pictures/:guid
 
-This retrieves the raw bytes that make up the picture.
+This retrieves the raw bytes that make up the Picture. This can be used directly in an HTML image tag if required.
 
 ### Rotate a Picture
 
-    POST /api/account/:accountid/pictures/:guid/rotate
+    POST /api/pictures/:guid/rotate
+
+This rotates the Picture 90 degrees clockwise.
+
+_Note: can not be used on Picture Attributes_
 
 ### Censor a Picture
 
-    POST /api/account/:accountid/pictures/:guid/censor
+    POST /api/pictures/:guid/censor
+
+This marks a Picture as censored.
+
+_Note: can not be used on Picture Attributes_
