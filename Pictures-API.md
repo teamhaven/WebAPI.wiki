@@ -6,7 +6,7 @@ The Pictures API allows Pictures stored in TeamHaven to be retrieved and modifie
 
 This retrieves the raw bytes that make up the Picture. This can be used directly in an HTML image tag if required.
 
-The `size` parameter resizes the image so it's longest edge is no larger than `N`.
+The `size` parameter resizes the image so it's longest edge is no larger than `N` pixels.
 
 ### Rotate a Picture
 
