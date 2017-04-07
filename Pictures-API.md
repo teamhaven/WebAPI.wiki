@@ -23,3 +23,49 @@ _Note: can not be used on Picture Attributes_
 This marks a Picture as censored.
 
 _Note: can not be used on Picture Attributes_
+
+### Uploading images to Picture Attributes
+
+    PUT /api/users/:id/pictures/:attributename
+
+Uploads a new image to a User Picture Attribute.
+
+    PUT /api/projects/:pid/targets/:id/pictures/:attributename
+
+Uploads a new image to a Target Picture Attribute.
+
+    PUT /api/projects/:pid/itemlists/:lid/items/:id/pictures/:attributename
+
+Uploads a new image to an Item Attribute.
+
+#### Request
+
+The request must be `multipart/form-data` and the file being uploaded must be the first (and only) part.
+
+`attributename` is the name of the attribute, not the Attribute ID.
+
+_Note: Requests can not exceed 64Mb. The maximum acceptable file size will be smaller than this as file size tends to increase when encoded for HTML upload._
+
+#### Response
+
+The response body will be a string containing a Guid.
+
+```json
+"1baba0de-e668-424a-abb4-2fcd10442bde"
+```
+
+This Guid will the the new Attribute Value for that Picture Attribute.
+
+### Retrieving the images from Picture Attributes
+
+If you know the Guid assigned to the Attribute Value, then you can request it directly:
+
+    GET /api/pictures/:guid
+
+Alternatively, you can use the following:
+
+    GET /api/users/:id/pictures/:attributename
+
+    GET /api/projects/:pid/targets/:id/pictures/:attributename
+
+    GET /api/projects/:pid/itemlists/:lid/items/:id/pictures/:attributename
