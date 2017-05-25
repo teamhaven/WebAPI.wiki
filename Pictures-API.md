@@ -60,12 +60,12 @@ This Guid will the the new Attribute Value for that Picture Attribute.
 
 If you know the Guid assigned to the Attribute Value, then you can request it directly:
 
-    GET /api/pictures/:guid
+    GET /api/pictures/:guid[?size=:size]
 
 Alternatively, you can use the following:
 
-    GET /api/users/:id/pictures/:attributename
+    GET /api/users/:id/pictures/:attributename[?size=:size]
 
-    GET /api/projects/:pid/targets/:id/pictures/:attributename
+    GET /api/projects/:pid/targets/:id/pictures/:attributename[?size=:size]
 
-    GET /api/projects/:pid/itemlists/:lid/items/:id/pictures/:attributename
+    GET /api/projects/:pid/itemlists/:lid/items/:id/pictures/:attributename[?size=:size]
