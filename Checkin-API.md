@@ -44,8 +44,3 @@ Send a status update.
 
     GET /api/calls/:id/checkins
 
-## Delete the checkins made against a Call
-
-    DELETE /api/calls/:id/checkins
-
-This will delete all the checkins that the logged in user has made against a Call. It is intended to provide a way of resetting the Call when the user mistakenly checks into the wrong one.
