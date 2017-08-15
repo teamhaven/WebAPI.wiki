@@ -101,8 +101,6 @@ The following EventType values may appear:
 - `3` Object was deleted
 - `4` Call's Answers were Created or Updated
 
-_Note: Only ObjectType 12 and EventType 4 are currently supported._
-
 The `Parent` property indicates which object contains the object that has changed. Typically `Parent.ObjectType` will be `9`, indicating the container is a TeamHaven Project, in which case `Parent.ObjectID` will be the Project's ID.
 
 ## Deleting messages
