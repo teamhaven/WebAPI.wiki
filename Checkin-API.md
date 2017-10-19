@@ -44,3 +44,6 @@ Send a status update.
 
     GET /api/calls/:id/checkins
 
+## List the checkins made by a User for a given date
+
+    GET /api/users/:id/checkins/:date
