@@ -10,6 +10,7 @@
 1. [[Skills API|Skills-API]]
 1. [[Vacancies API|Vacancies-API]]
 1. [[Account API|Account-API]]
+1. [[Checkin API|Checkin-API]]
 
 ### Data
 1. [[Answers API|Answers-API]]
@@ -18,7 +19,6 @@
 
 ### TeamHaven Mobile
 1. [[Collector API|Collector-API]]
-1. [[Checkin API|Checkin-API]]
 1. [[File upload API|File-upload-API]]
 
 ### Utility
