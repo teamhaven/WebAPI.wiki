@@ -171,3 +171,4 @@ If the API returns both an HTTP and an HTTPS endpoint, it is recommended that cl
 1. Be prepared for the API to return `301` and `302` redirect responses and resubmit your request to the new location.
 1. Flag `301` responses to a developer so they are aware that the application is using deprecated URLs.
 1. Never assume that your API call will succeed - always check the response status code.
+1. In order to avoid reaching throttling limits, ensure your code is optimised so that it does not make unnecessary repeated requests.
