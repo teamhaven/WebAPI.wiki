@@ -42,7 +42,7 @@ The API expects the User-Agent header to conform to the following syntax:
 
 Optionally you may also include version information:
 
-`User-Agent: app=TeamHaven Mobile for Android; v=2.1.3241; email=support@teamhaven.com`
+`User-Agent: app=application name; v=2.1.3241; email=contact email address`
 
 *Other User-Agent values will be accepted for minor usage, but sustained usage will result in a `400 - Bad Request` response.*
 
