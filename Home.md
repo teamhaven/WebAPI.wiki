@@ -20,7 +20,11 @@ Please include the following information:
 
   `Authorization: Basic c3RvbnkvdGVzdDp0ZXJyaWVy`
 
-3. The request body you are sending, eg:
+3. The User-Agent header you are using, eg:
+
+  `User-Agent: app=application name; email=contact email address`
+
+4. The request body you are sending, eg:
 
 ```javascript
 {
