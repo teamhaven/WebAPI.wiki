@@ -1,6 +1,6 @@
 The Web API is a new REST based interface to key parts of the TeamHaven Server business layer. It is available under the `/api` URL of TeamHaven web servers.  
 
-1. [Authorization](#authorization)  
+1. [Authorisation](#authorisation)  
 1. [Content-Type header](#content-type-header)  
 1. [User-Agent header](#user-agent-header)  
 1. [Request throttling](#request-throttling)
