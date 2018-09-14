@@ -89,6 +89,7 @@ The contents of messages in the queue are JSON UTF-8 strings. The JSON represent
 ```
 
 The following ObjectType values may appear:
+- `1` Object is a Questionnaire
 - `6` Object is a Target
 - `7` Object is a User
 - `9` Object is a Project
