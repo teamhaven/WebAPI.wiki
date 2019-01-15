@@ -101,7 +101,7 @@ The name of a field to sort the results by. The default is `Target.Name`, but ca
 
 ### Response
 
-The response is a [Paged Result](Paged Result), where the `Items` array is a list of Targets that match the search criteria:
+The response is a [Paged Result](Paged-Result), where the `Items` array is a list of Targets that match the search criteria:
 
 ```javascript
 {
