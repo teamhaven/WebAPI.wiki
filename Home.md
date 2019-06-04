@@ -36,6 +36,8 @@ Please include the following information:
 }
 ```
 
+5. The response or any error messages you are receiving
+
 ### Things to try
 
 #### 403 responses
