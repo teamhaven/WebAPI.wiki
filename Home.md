@@ -41,7 +41,7 @@ Please include the following information:
 ### Things to try
 
 #### 403 responses
-If you are getting a 403 response, then:
+If you are getting a [403 response](API#403---forbidden), then:
 
 1. Validate that your login credentials work by logging into the TeamHaven website with them.
 
@@ -54,9 +54,18 @@ If you are getting a 403 response, then:
 4. Have you filled out the necessary IDs in the request body as well as in the URL?
 
 #### 404 responses
-The API will return a 404 response if either
+The API will return a [404 response](API#404---not-found) if either
 
 a) You are correctly authorised, but the ID you are attempting to access really doesn't exist, or  
 b) You are attempting to access an ID that doesn't belong to your TeamHaven Account.  
 
 In either case, it is normally using incorrect IDs (Project IDs, Target IDs, User IDs) that are to blame.
+
+#### 429 responses
+If you are getting a [429 response](API#429---too-many-requests), your requests are being [throttled](API#request-throttling). This could be because:
+
+a) You have sent too many requests within the indicated time period, or  
+b) One or more of the required headers, such as the [User-Agent header](API#user-agent-header) or [Authorization header](API#authorisation), have not been provided or are incorrect.
+
+#### Other responses
+See the [Status codes](API#status-codes) section of the [API overview](API) for more possible responses.
