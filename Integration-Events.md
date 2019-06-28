@@ -118,4 +118,4 @@ See the [Windows Azure Storage Queue documentation](https://docs.microsoft.com/e
 Once a message has been successfully processed, use `DeleteMessage` to remove it from the queue. 
 
 ## Example code
-[Example 2](https://github.com/teamhaven/WebAPI/tree/master/Examples/Example2) and [Example 3](https://github.com/teamhaven/WebAPI/tree/master/Examples/Example2) in the WebAPI GitHub repository show how to process Integration Events.
+[Example 2](https://github.com/teamhaven/WebAPI/tree/master/Examples/Example2) and [Example 3](https://github.com/teamhaven/WebAPI/tree/master/Examples/Example3) in the WebAPI GitHub repository show how to process Integration Events.
