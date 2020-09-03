@@ -3,7 +3,7 @@ The TeamHaven Web API provides an HTTP & JSON based interface to core TeamHaven 
 **Please "watch" this repository if you are using the Web API so we can keep you informed of changes.**
 
 ## Getting started
-The [[API overview|API]] is essential reading to understand the basic principals of how to use the API.
+The [[API overview|API]] is essential reading to understand the basic principles of how to use the API.
 
 We use [Fiddler](http://www.telerik.com/fiddler) and the [JSON formatter](http://goo.gl/ZDLWY0) extension for Google Chrome when working with the Web API, and we recommend you do too.
 
