@@ -391,7 +391,7 @@ Retrieves the Call's questionnaire. This questionnaire will be customised for th
 }
 ```
 
-### Get Call's Questionnaire Mannifest
+### Get Call's Questionnaire Manifest
 
     GET /api/calls/:id/questionnaire/manifest
 
