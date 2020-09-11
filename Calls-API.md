@@ -9,6 +9,9 @@ The Calls API provides access to TeamHaven's Call Management functionality. To a
 1. [Get the User assigned to a Call](#get-the-user-assigned-to-a-call) 
 1. [Get a Call's Questionnaire](#get-calls-questionnaire)
 1. [Get a Call's Questionnaire Manifest](#get-calls-questionnaire-manifest)
+1. [Activate a Call](#activate-a-call)
+1. [Deactivate a Call](#deactivate-a-call)
+1. [Withdraw a Call](#withdraw-a-call)
 
 ### Get Call
 
@@ -643,3 +646,34 @@ This format is more suitable for applications wishing to extract information fro
 ```
 
 _Note: This API will be replaced by `GET /api/calls/:id/questionnaire` using a custom media type in a future version of the API._
+
+### Activate a Call
+
+    PUT /api/calls/:id/commands/activate
+
+Activates the Call with the specified Call ID.
+
+No request body is required so the Content-Length header should be set to zero.
+
+Default response: `204 - No Content` indicating that the activate command has been completed.
+
+### Deactivate a Call
+
+    PUT /api/calls/:id/commands/deactivate
+
+Deactivates the Call with the specified Call ID.
+
+No request body is required so the Content-Length header should be set to zero.
+
+Default response: `204 - No Content` indicating that the deactivate command has been completed.
+
+### Withdraw a Call
+
+    PUT /api/calls/:id/commands/withdraw
+
+Withdraws (cancels) the Call with the specified Call ID.
+
+No request body is required so the Content-Length header should be set to zero.
+
+Default response: `204 - No Content` indicating that the withdraw command has been completed.
+
