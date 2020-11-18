@@ -138,7 +138,7 @@ if (response.StatusCode == 429) Thread.Sleep(Int32.Parse(response.Headers["Retry
 ```
 
 ## 5xx - Server-side error responses
-Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
+Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. If 5xx responses persist, please contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
 
 # HTTP Redirects
 The API uses HTTP redirection where appropriate. Clients should assume that any request may result in a redirection. Receiving an HTTP redirection is not an error and clients should follow that redirect. Redirect responses will have a Location header field which contains the URI of the resource to which the client should repeat the requests.
