@@ -101,7 +101,7 @@ _Note: If the current version of the Project's Questionnaire references the orig
 
     GET /api/projects/:pid/itemlists/:id/schema
 
-Retrieves a specific Item List's schema.
+Retrieves a specific Item List's Attribute Schema.
 
 
 ## Managing Item List contents
