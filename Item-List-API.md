@@ -7,6 +7,7 @@ _Note: This API is under development and may change without notice._
 1. [Delete an Item List](#delete-an-existing-item-list)
 1. [Create a new Item List](#create-a-new-item-list)
 1. [Create a new version of an existing Item List](#create-a-new-version-of-an-existing-item-list)
+1. [Get an Item List Schema](#get-an-item-list-schema)
 
 #### Item List contents
 1. [Search for Items within an Item List](#search-for-items-within-an-item-list)
@@ -96,13 +97,20 @@ _Note: If the current version of the Project's Questionnaire references the orig
 
 `empty` - If `true` then the new version will be created empty. If `false` then the contents of the original Item List will be copied into the new version.
 
+### Get an Item List Schema
+
+    GET /api/projects/:pid/itemlists/:id/schema
+
+Retrieves a specific Item List's schema.
+
+
 ## Managing Item List contents
 
 ### Search for Items within an Item List
 
     GET /api/projects/:pid/itemlists/:lid/items?[output=:output]&[sort=:sort]
 
-Searches for Items matching the specified criteria and returns a [Paged Result](Paged Result).
+Searches for Items matching the specified criteria and returns a [Paged Result](Paged-Result).
 
 #### Request parameters
 
