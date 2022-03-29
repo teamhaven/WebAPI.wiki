@@ -8,6 +8,8 @@ This retrieves the raw bytes that make up the Picture. This can be used directly
 
 The `size` parameter resizes the image so it's longest edge is no larger than `N` pixels.
 
+_Note: use of this endpoint for bulk picture exports may result in increased levels of throttling._
+
 ### Rotate a Picture
 
     POST /api/pictures/:guid/rotate
