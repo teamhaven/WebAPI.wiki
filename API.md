@@ -44,8 +44,6 @@ Optionally you may also include version information:
 
 `User-Agent: app=application name; v=2.1.3241; email=contact email address`
 
-*Other User-Agent values may be accepted for minor usage, but sustained usage will result in a `400 - Bad Request` response.*
-
 We use this information so we know who is using the Web API and also so we can keep developers informed about upcoming changes and get in touch with them should an application cause any problems. Requests containing no User-Agent header or a User-Agent header not conforming to the above syntax may be subject to increased throttling.
 
 ## User-Agent verification
