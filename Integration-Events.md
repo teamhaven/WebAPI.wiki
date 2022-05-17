@@ -1,4 +1,4 @@
-Integration Events provide an easy way to ensure that a third party system is kept up to date with changes made to Answers, Calls, Targets and Users in TeamHaven.
+Integration Events provide an easy way to ensure that a third party system is kept up to date with changes made to Answers, Calls, Targets, Users and Questionnaires in TeamHaven.
 
 Integration Events are exposed through a Microsoft Windows Azure queue. When an update is made in TeamHaven, a new message is added to the queue which summarises the changes made. This information is called an _Integration Event_.
 
